@@ -45,9 +45,15 @@ latest_posts:
   }
 </style>
 
+<!-- About Me sits beside the portrait; the empty div below starts Skills under the photo. -->
+<div markdown="1" style="overflow: hidden;">
+
 ## About Me
 
-placeholder
+I am a graduating senior with the class of 2027 from Carthage College with a B.S in Physics and B.A in Applied Engineering with a minor in mathematics. I choose physics and engineering as I have always enjoyed large open ended problems and combining both of these fields provides me with many. After graduation, I plan to pursue a PhD researching advanced spacecraft propulsion methodologies focusing on experimental diagnostic systems. I have prepared myself for this next step by gaining research experience in microgravity fluids and spacecraft propulsion systems during my undergraduate.
+
+</div>
+<div style="clear: both;"></div>
 
 ## Skills Summary
 
