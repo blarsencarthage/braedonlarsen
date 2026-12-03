@@ -30,7 +30,7 @@ placeholder
     <div class="caption">placeholder</div>
   </div>
   <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
     <div class="caption">placeholder</div>
   </div>
 </div>
