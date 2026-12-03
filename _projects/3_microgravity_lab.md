@@ -3,14 +3,14 @@ layout: page
 title: "Carthage Microgravity Lab"
 role: "Student Researcher · Wisconsin Space Grant Consortium · Aug 2024 – Present"
 description: "placeholder"
-img: assets/img/placeholder.png
+img: assets/img/microgravity_payload_bench.jpg
 permalink: /portfolio/microgravity-lab/
 importance: 3
 ---
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; margin: 1.5rem 0;">
   <div style="flex: 2 1 240px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/microgravity_payload_bench.jpg" title="image" class="img-fluid rounded z-depth-1" %}
     <div class="caption">placeholder</div>
   </div>
   <div markdown="1" style="flex: 3 1 320px;">
@@ -43,7 +43,7 @@ placeholder
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0;">
   <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/microgravity_oscilloscope.jpg" title="image" class="img-fluid rounded z-depth-1" %}
     <div class="caption">placeholder</div>
   </div>
   <div style="flex: 1 1 260px;">

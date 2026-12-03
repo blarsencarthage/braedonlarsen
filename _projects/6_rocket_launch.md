@@ -3,14 +3,14 @@ layout: page
 title: "WSGC Collegiate Rocket Launch"
 role: "Team Lead · Sep 2025 – Present"
 description: "placeholder"
-img: assets/img/placeholder.png
+img: assets/img/rocket_launch.jpg
 permalink: /portfolio/rocket-launch/
 importance: 6
 ---
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; margin: 1.5rem 0;">
   <div style="flex: 2 1 240px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/rocket_launch.jpg" title="image" class="img-fluid rounded z-depth-1" %}
     <div class="caption">placeholder</div>
   </div>
   <div markdown="1" style="flex: 3 1 320px;">

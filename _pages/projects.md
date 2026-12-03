@@ -25,10 +25,16 @@ children:
     permalink: /portfolio/rocket-launch/
   - title: Project Hail Mary
     permalink: /portfolio/project-hail-mary/
+  - title: Extracurricular Leadership
+    permalink: /portfolio/extracurricular-leadership/
   - title: In-Class Lectures
     permalink: /portfolio/in-class-lectures/
   - title: Elevator Pitch
     permalink: /portfolio/elevator-pitch/
+  - title: Portfolio Goals
+    permalink: /portfolio/portfolio-goals/
+  - title: Carthage Milestones
+    permalink: /portfolio/carthage-milestones/
 ---
 
 <!-- Each entry is generated from a file in _projects/ (ordered by "importance"): title, role, description and img come from that file's front matter. -->

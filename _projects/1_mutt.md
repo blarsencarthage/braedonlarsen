@@ -46,7 +46,19 @@ placeholder
 
 ## Reflection
 
-placeholder
+<!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (OSU SoP, GT Short Answers, OSU Writing Sample). Mostly your sentences; connecting lines are new. -->
+
+My most formative research experience has been Microgravity Ullage Trapping Technology (MUTT), a suborbital payload scheduled to fly with Virgin Galactic. MUTT occupied most of both NASA OSTEM internships at Johnson Space Center and the academic year in between, and it continues in-house at Carthage's Microgravity Lab under Dr. Crosby.
+
+Without gravity, gas and liquid in a tank do not separate on their own, so a spacecraft cannot vent gas without also losing propellant. MUTT investigates the viability of using an ultrasonic phased array to produce a pressure trap within the fluid of a propellant tank long enough to hold nucleated gas, inducing phase separation in microgravity so that gas can be vented during refueling. My PI, Dr. Crosby, had me develop the diagnostics that would verify trapping in microgravity, program the Python flight software for the payload, and help develop simulations of the acoustic field.
+
+The payload's mass, volume, and power limitations ruled out laser-based methods such as holography, leaving optical cameras as the only diagnostic. My first benchtop design used a 20,000 fps high-speed camera to image the wave of nucleation as the acoustic wave traveled through a cuvette of fluid. My measurements disagreed with my predictions. Refraction through the fluid and the cuvette, combined with the unknown depth of each bubble, distorted apparent diameters by over 21%, depending on each bubble's position in the cuvette and the frequency of the acoustic field used to nucleate it. A single camera couldn't separate a bubble's size from its depth, so the planned method for flight would not work.
+
+I redesigned the flight system around multiple synchronized cameras and the tank's known geometry. Using a ray-tracing model to account for the system's refraction, I reconstructed each bubble's 3D position, corrected the sizes of 0.03 to 0.1 mm bubbles against calibration targets of known diameter, and mapped how the error grows with occlusion and distance from the cameras. I have presented this research at PhysCon and Midstates, and presented MUTT's Critical Design Review and Flight Readiness Review to NASA's TechLeap review panel. This methodology is the basis of a first-author paper in preparation and appears in a co-authored AIAA SciTech 2027 paper on the broader project.
+
+The simulations taught me a second lesson. Using COMSOL Multiphysics to model acoustic fields, I had to understand the parameters I entered, but the underlying "math engine" that drives my model's results stayed behind the curtain for me as the end user. This failed me when my model showed massive, unexpected pressure amplitudes I couldn't account for. I ultimately found that the way COMSOL calculated reflections compounded, leading to a vast overestimate. Since then, rather than simulating an entire system or proposed design, I first ask what key questions a model must answer and how to constrain its variables with the simplest model.
+
+This work built what I consider my strongest skills, developing diagnostic tools for environments where observation is difficult and combining those observations with predictions based on simulations and models. I have met disagreement between measurement and prediction many times since, and when measurements fall outside a prediction's expected bounds, I use the disagreement to find what the prediction missed. MUTT also left me with questions, such as whether a hydrophone could measure the acoustic field directly rather than reconstructing it from bubble behavior, without perturbing the field it measures. These questions were outside the scope of the project, and they are a large part of why I want to pursue a PhD, where I can own the full scope of a project, learn to ask and answer my own questions and judge which ones matter, and have the time to fully study them.
 
 ## Files & Links
 
