@@ -85,14 +85,14 @@ nav_order: 2
 
 ## Projects
 
-**Applied Engineering Thesis — Development of a Warm Gas Thruster Test Stand** · Aug – Dec 2026 ([more]({{ '/portfolio/engineering-thesis/' | relative_url }}))
+**Applied Engineering Thesis — Development of a Warm Gas Thruster Test Stand** · Aug – Dec 2026
 
 - Designed a benchtop resistojet test stand to measure specific impulse gains in small-scale thrusters under added heat from a gas heat exchanger, and developed a CAD model in Onshape
 - Designed a custom copper-block heat exchanger to improve the specific impulse of the exhaust gas
 - Constrained the system to produce ~10 N of thrust using a mass flow rate of 14 g/s at 250 psig input pressure
 - Predicted an 8.6% improvement in exhaust specific impulse after engaging the heat exchanger, based on flow and heat-transfer calculations
 
-**WSGC Collegiate Rocket Launch — Team Lead** · Nov 2025 – Apr 2026 ([more]({{ '/portfolio/rocket-launch/' | relative_url }}))
+**WSGC Collegiate Rocket Launch — Team Lead** · Nov 2025 – Apr 2026 ([more]({{ '/portfolio/extracurricular-leadership/' | relative_url }}))
 
 - Managed a six-person team, covering scheduling, deliverables, and timelines, and taught new members rocketry practices and how to work on an engineering team
 - Wrote design documentation justifying design decisions for both a critical design review and a flight readiness review
@@ -100,7 +100,7 @@ nav_order: 2
 - Led flight software development in C on an Arduino Nano that actuated control surfaces to orient the rocket in response to IMU orientation, acceleration, and mission time
 - Achieved an apogee of 2800 ft vs the 3200 ft target, with a successful deployment of the active control system rolling 90 degrees and back, then passively maintaining the current roll
 
-**Space for Teachers: Project Hail Mary — Demo Model Designer** · Oct 2025 – Apr 2026 ([more]({{ '/portfolio/project-hail-mary/' | relative_url }}))
+**Space for Teachers: Project Hail Mary — Demo Model Designer** · Oct 2025 – Apr 2026
 
 - Designed and fabricated a 1:72-scale model of the Hail Mary as described in _Project Hail Mary_ by Andy Weir
 - Tested the fabricated model with a 1 meter tether length spinning at 3 RPM, using a variable center-of-mass ring adjusted for modular weight placement

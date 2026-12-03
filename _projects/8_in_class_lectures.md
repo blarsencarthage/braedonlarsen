@@ -2,42 +2,9 @@
 layout: page
 title: "In-Class Lectures"
 role: "PHY2300 Modern Physics"
-description: "placeholder"
-img: assets/img/placeholder.png
 permalink: /portfolio/in-class-lectures/
-importance: 8
+importance: 2
 ---
-
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; margin: 1.5rem 0;">
-  <div style="flex: 2 1 240px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-  </div>
-  <div markdown="1" style="flex: 3 1 320px;">
-
-placeholder
-
-  </div>
-</div>
-
-## What I Did
-
-placeholder
-
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0;">
-  <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-  </div>
-  <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-  </div>
-</div>
-
-## Results
-
-placeholder
 
 ## Reflection
 
@@ -52,13 +19,3 @@ This project was significant, as it was my first major independent solo project 
 I built on this as a preceptor in the physics department, which is my primary teaching experience and which I sought out to prepare for teaching in graduate school. In an upper-level classical mechanics course for physics majors, I ran my own precept sessions, giving lectures and answering questions. During my preceptorship, I was also asked to help tutor sections of algebra-based physics while the professor was away. I worked with multiple students who proclaimed that they didn't like or want to do "math". Working with them, I had to change my approach to teaching and realize that physics isn't just the "math" behind equations. I adjusted the lessons to talk about the concepts only and slowly introduced the math over time, adding one quantity after another until they understood the concept not through math but through the intuition of examples.
 
 The same skills carried into presenting my research. I have presented MUTT at PhysCon as a poster and at Midstates as an oral presentation, at the MOSAICS conference during both of my NASA internships, and in MUTT's Critical Design Review and Flight Readiness Review to NASA's TechLeap review panel. Each audience needed a different explanation of the same work. Through teaching, I learned how to adapt an explanation for different students, and the level of understanding needed to teach a topic well, which is the same level of understanding I need to explain my research to people outside of it.
-
-<!-- Replace placeholder.png with the Obsidian image "Pasted image 20261118230649.png" (copy it into assets/img/, e.g. as fusion_lecture_slide.png). -->
-<div style="max-width: 720px; margin: 1.5rem auto;">
-  {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="Final lecture slide" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Here is one of the final slides from the lecture that I put together. This slide takes all of the previous topics of the presentation and combines them together to create a final example of how solar fusion works and the energies involved.</div>
-</div>
-
-## Files & Links
-
-placeholder

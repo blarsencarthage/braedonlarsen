@@ -2,7 +2,6 @@
 layout: page
 title: portfolio
 permalink: /portfolio/
-description: placeholder
 nav: true
 nav_order: 1
 dropdown: true
@@ -11,30 +10,14 @@ children:
   - title: overview
     permalink: /portfolio/
   - title: divider
-  - title: M.U.T.T. (2025)
+  - title: M.U.T.T.
     permalink: /portfolio/mutt/
-  - title: EP4 Internship (2026)
-    permalink: /portfolio/ep4-internship/
-  - title: Microgravity Lab
-    permalink: /portfolio/microgravity-lab/
-  - title: Engineering Thesis
-    permalink: /portfolio/engineering-thesis/
-  - title: Engineering Practice
-    permalink: /portfolio/engineering-practice/
-  - title: Collegiate Rocket Launch
-    permalink: /portfolio/rocket-launch/
-  - title: Project Hail Mary
-    permalink: /portfolio/project-hail-mary/
-  - title: Extracurricular Leadership
-    permalink: /portfolio/extracurricular-leadership/
   - title: In-Class Lectures
     permalink: /portfolio/in-class-lectures/
-  - title: Elevator Pitch
-    permalink: /portfolio/elevator-pitch/
-  - title: Portfolio Goals
-    permalink: /portfolio/portfolio-goals/
-  - title: Carthage Milestones
-    permalink: /portfolio/carthage-milestones/
+  - title: Engineering Practice
+    permalink: /portfolio/engineering-practice/
+  - title: Extracurricular Leadership
+    permalink: /portfolio/extracurricular-leadership/
 ---
 
 <!-- Each entry is generated from a file in _projects/ (ordered by "importance"): title, role, description and img come from that file's front matter. -->

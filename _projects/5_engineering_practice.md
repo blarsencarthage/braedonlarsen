@@ -2,42 +2,23 @@
 layout: page
 title: "Engineering Practice I & II"
 role: "Experimentation Lead · EGR 2700 & EGR 2710 Cumulative Project"
-description: "placeholder"
 img: assets/img/eng_practice_cart.jpg
 permalink: /portfolio/engineering-practice/
-importance: 5
+importance: 3
 ---
 
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; margin: 1.5rem 0;">
-  <div style="flex: 2 1 240px;">
-    {% include figure.liquid loading="eager" path="assets/img/eng_practice_cart.jpg" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-  </div>
-  <div markdown="1" style="flex: 3 1 320px;">
-
-placeholder
-
-  </div>
+<div style="max-width: 720px; margin: 1.5rem auto;">
+  {% include figure.liquid loading="eager" path="assets/img/eng_practice_cart.jpg" title="image" class="img-fluid rounded z-depth-1" %}
 </div>
-
-## What I Did
-
-placeholder
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0;">
   <div style="flex: 1 1 260px;">
     {% include figure.liquid loading="eager" path="assets/img/eng_practice_wheel_rig.jpg" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
   </div>
   <div style="flex: 1 1 260px;">
     {% include figure.liquid loading="eager" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
   </div>
 </div>
-
-## Results
-
-placeholder
 
 ## Reflection
 
@@ -54,7 +35,3 @@ Skipping thorough documentation of my reasoning helped me get to an answer faste
 My engineering thesis brought these lessons together. Working in JSC's Propulsion Systems branch, I rebuilt a propellant gauging test stand for the Intuitive Machines IM-3 lunar lander, and this project led me to choose and independently design a warm-gas (electrothermal) thruster test stand for my thesis. The stand is designed to measure the specific impulse gain from heating the propellant before it reaches the nozzle. I sized the heater as a copper-block heat exchanger and chose a thrust of ~10 N, and my flow and heat-transfer model predicted an 8.6% gain in specific impulse. As the first project where I had to take requirements and make a quantitative prediction on my own, it taught me about both defending design decisions and thermal propulsion, specifically how much performance comes from adding energy to propellant.
 
 As a physicist, these courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
-
-## Files & Links
-
-placeholder

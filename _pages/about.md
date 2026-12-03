@@ -60,7 +60,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 ### Transferable Skills
 
 - **Communication**
-  - Coordinated CRL team and managed project deliverables and deadlines ([WSGC Collegiate Rocket Launch]({{ '/portfolio/rocket-launch/' | relative_url }}))
+  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Leadership]({{ '/portfolio/extracurricular-leadership/' | relative_url }}))
 - **Presentation Skills**
   - Prepared and presented formal oral and poster presentations for academic conferences
   - Prepared lectures to be given in class as part of both ([In-Class Lectures]({{ '/portfolio/in-class-lectures/' | relative_url }}))
@@ -81,7 +81,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
   - Formal coursework lead to projects developing in: Java, C, C#, Swift, Python, and MATLAB
   - Programming and Analysis: Python (NumPy, Pandas, TrackPy, OpenCV, Matplotlib), C, C#, MATLAB (Phased Array Toolbox, Data Plotting), Java, JavaScript (WebUI Design), LabVIEW (LXI Interfacing), Mathematica
   - Personal projects in plasma simulations undertaken in python using plasmapy
-  - Software development of experimental control software for suborbital payload written in Python and C ([Carthage Microgravity Lab]({{ '/portfolio/microgravity-lab/' | relative_url }}))
+  - Software development of experimental control software for suborbital payload written in Python and C ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
 - **Flight and Embedded Systems**
   - C and Python flight software, Linux, Raspberry Pi, Arduino, Windows IoT Services
 - **Manufacturing Equipment**
@@ -97,18 +97,11 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Simulation and Modeling**
   - COMSOL Multiphysics, SOLIDWORKS Simulation, Autodesk FEA, Blender Cycles Ray-Tracing, Python Optimization and Parameter Space Mapping
 - **Experimental Design**
-  - Designed and tested optical rigging system for calculating 3D "refraction field" to measure the change in apparent size of objects from within cylindrical tank. ([Carthage Microgravity Lab]({{ '/portfolio/microgravity-lab/' | relative_url }}))
+  - Designed and tested optical rigging system for calculating 3D "refraction field" to measure the change in apparent size of objects from within cylindrical tank. ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
   - Lab Equipment: Instron Material Testing Systems, Armfield C30 Wind Tunnel, Pickering LXI Cabinet, Arbitrary Waveform Generators, Oscilloscopes
 - **Literature Research**
   - Developed research hypotheses and searched to find suitable pieces of literature and extract pertinent information from them on multiple occasions.
 
-## Contact Me
-
-| Email       | Phone       |
-| :---------- | :---------- |
-| placeholder | placeholder |
-
 <div style="max-width: 640px; margin: 2rem auto 0;">
   {% include figure.liquid loading="lazy" path="assets/img/nasa_photo.jpg" title="Braedon Larsen" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
 </div>
