@@ -82,7 +82,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 
 **Project goal:** Use a phased array of ultrasonic transducers to generate a pressure null that traps gas nucleated from liquid propellant, creating phase separation of liquid and gas in microgravity for refueling operations.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -100,8 +100,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 - Determined early sizing constraints for the upper experimental compartment and data collection systems, based on predicted bubble size, dissolved gas volume, and payload size limits
 - Developed 2D bubble position and size analysis in Python using TrackPy and OpenCV to feed design decisions
 
-  </div>
-
+</div>
 </div>
 
 <hr>
@@ -120,8 +119,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 - Extended data analysis to determine 3D bubble size and position in the cylindrical tank from optical cameras using multiple camera perspectives
 - Developed a resonant-radiation-force model of a 100 kHz phased-array acoustic trap to predict pressure-null generation locations inside a bounded model of the tank
 
-  </div>
-
+</div>
 </div>
 
 <hr>
@@ -151,8 +149,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 - OSTEM Intern Exit Presentation, Microgravity Ullage Trapping Technology EP4 Progress Update — Houston, TX · Aug 2025
 - Alvarez, J., Bonnett, O., Farmer, S., Farr, S., and **Larsen, B.**, "Acoustic Phase Separation for In-Space Refueling" — MOSAICS Student Symposium, Houston, TX · Jul 2025
 
-  </div>
-
+</div>
 </div>
 
 <hr>
@@ -182,5 +179,5 @@ The simulations taught me a second lesson. Using COMSOL Multiphysics to model ac
 
 This work built what I consider my strongest skills, developing diagnostic tools for environments where observation is difficult and combining those observations with predictions based on simulations and models. I have met disagreement between measurement and prediction many times since, and when measurements fall outside a prediction's expected bounds, I use the disagreement to find what the prediction missed. MUTT also left me with questions, such as whether a hydrophone could measure the acoustic field directly rather than reconstructing it from bubble behavior, without perturbing the field it measures. These questions were outside the scope of the project, and they are a large part of why I want to pursue a PhD, where I can own the full scope of a project, learn to ask and answer my own questions and judge which ones matter, and have the time to fully study them.
 
-  </div>
+</div>
 </div>

@@ -82,7 +82,7 @@ importance: 3
 
 Throughout my time at Carthage I have stood out as a double major in physics and applied engineering. This portfolio discusses how working within a physics degree has shaped me, but equally as important to the person I am nearing the end of college is my work in engineering. There have been several impactful experiences in engineering that have taught me lessons I would have never learned in physics. The first major experience that comes to my mind is the Engineering Practice courses taught by Dr. Lavorata.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -110,7 +110,7 @@ I did not fully take this lesson into my research at first. Early on in my resea
 
 Skipping thorough documentation of my reasoning helped me get to an answer faster, which works in courses where the ideas are presented in approachable chunks. For research, however, I needed that documentation to go back and understand how I arrived at my conclusions. After this, I began organizing my knowledge by writing down or dictating my thoughts as I have them, and then revising my notes to build my knowledge on the subject. I have found that in research, depending on the environment, projects can get less structured and more chaotic, and there is less motivation to keep up with documentation practices. Because of this, I make it my effort to document thoroughly and effectively, so that beyond my own time on a particular project, my work is remembered and accessible to others. Having to write out processes or ideas also gives a different perspective for sanity-checking than when the idea is only in your head. Engineering documentation can slow you down in some ways, but it helps ensure you never have to backtrack over yourself.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -137,5 +137,12 @@ My engineering thesis brought these lessons together. Working in JSC's Propulsio
 
 As a physicist, these courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
 
-  </div>
+</div>
+</div>
+
+<!-- PDF viewer: scrollable preview of the document; the link above it downloads/opens the full file. -->
+<div class="pdf-viewer" style="margin: 0.5rem 0 1.5rem;">
+  <object data="{{ '/assets/pdf/larsen_thesis_final_report.pdf' | relative_url }}" type="application/pdf" style="width: 100%; height: 75vh; min-height: 480px; border: 1px solid var(--global-divider-color); border-radius: 8px;">
+    <p>Your browser can't show the PDF here. <a href="{{ '/assets/pdf/larsen_thesis_final_report.pdf' | relative_url }}">Open the thesis final report (PDF)</a>.</p>
+  </object>
 </div>

@@ -86,7 +86,7 @@ These roles also taught me my limits. In Spring 2026 I was leading the Collegiat
 
 My goal after a PhD is to lead research in propulsion, and I want to run a research group the way I ran these teams, making sure new engineers understand the whys and hows of both the design and the project. I believe academia has a duty to the people within it, to help our fields grow and to make sure everyone who can be a researcher has the chance to be one.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -110,7 +110,7 @@ Team Lead · Nov 2025 – Apr 2026
 
 As team lead for Carthage's Wisconsin Space Grant Consortium Collegiate Rocket Launch team, I led members with no experience in rocketry or, for many, in any engineering project. Through group discussions and feedback on new members' work, I made the team a place where people learned the whys of engineering design and not just the hows. The team built and launched a rocket that met the project's active control criteria.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -128,7 +128,7 @@ Secretary · 2024–25 · President · 2025–26 · Treasurer · 2026–27
 
 As President of Carthage's Society of Physics Students chapter, I set its policy and chose events to build a physics and engineering community. At meetings, I made a point to help new members with homework and course advising. The chapter also funded and sent seven members to the 2025 Physics and Astronomy Congress, connecting them with the physics community and graduate schools. I have also served SPS as Secretary and now Treasurer, and served as President of the Carthage Rocketry Club.
 
-  </div>
+</div>
 </div>
 
 <hr>
@@ -150,5 +150,5 @@ Demo Model Designer · Oct 2025 – Apr 2026
 
 placeholder
 
-  </div>
+</div>
 </div>
