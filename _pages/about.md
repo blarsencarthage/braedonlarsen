@@ -38,13 +38,46 @@ latest_posts:
   }
 </style>
 
-<!-- Portrait + About Me row: the photo stays on the left with About Me beside it; on narrow screens About Me drops below the photo. -->
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.5rem;">
-  <div style="flex: 0 0 280px; max-width: 100%;">
+<!-- Portrait + About Me row: photo on the left, About Me beside it (drops below on phones), on a soft gradient. -->
+<style>
+  .intro-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(181, 9, 172, 0.18), rgba(181, 9, 172, 0.02));
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--global-theme-color) 22%, transparent),
+      color-mix(in srgb, var(--global-theme-color) 3%, transparent)
+    );
+  }
+  .intro-photo {
+    flex: 0 0 280px;
+    max-width: 100%;
+  }
+  .intro-photo figure {
+    margin: 0;
+  }
+  .intro-text {
+    flex: 1 1 300px;
+    min-width: 0;
+    font-size: clamp(1.05rem, 0.73rem + 0.71vw, 1.6rem); /* grows with the screen so the text block stays about as tall as the portrait */
+    line-height: 1.7;
+  }
+  .intro-text h2 {
+    font-size: 2.4rem;
+  }
+</style>
+
+<div class="intro-row">
+  <div class="intro-photo">
     {% include figure.liquid loading="eager" path="assets/img/prof_pic.jpg" title="Braedon Larsen" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
   </div>
-  <div markdown="1" style="flex: 1 1 300px; min-width: 0;">
+  <div class="intro-text" markdown="1">
 
 ## About Me
 
@@ -124,12 +157,6 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
   - Developed research hypotheses and searched to find suitable pieces of literature and extract pertinent information from them on multiple occasions.
 
 </details>
-
-## Contact Me
-
-| Email       | Phone       |
-| :---------- | :---------- |
-| placeholder | placeholder |
 
 <!--
 Photo reel: cycles every 5 seconds (pauses while the mouse is over it). To edit a slide, change its file name (src) or caption (data-caption).
