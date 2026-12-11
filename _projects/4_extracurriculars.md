@@ -56,7 +56,7 @@ importance: 4
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/rocket_launch.jpg" title="Collegiate Rocket Launch rocket on the pad" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">Carthage's CRL teams finished competition rocket on the pad ready for launch</div>
 </div>
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (UCB Smead Scholars, GT Short Answers). Mostly your sentences; connecting lines are new. -->
@@ -77,7 +77,7 @@ Team Lead · Nov 2025 – Apr 2026
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/rocket_onboard_camera.jpg" title="View from the rocket onboard camera" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">View from the CRL rocket on ascent</div>
 </div>
 
 - Managed a six-person team, covering scheduling, deliverables, and timelines, and taught new members rocketry practices and how to work on an engineering team
@@ -98,7 +98,7 @@ Secretary · 2024–25 · President · 2025–26 · Treasurer · 2026–27
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/sps_trebuchet.jpg" title="SPS trebuchet" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">SPS's in-house built trebuchet for launching pumpkins 150 ft for our annual harvest hurl event</div>
 </div>
 
 As President of Carthage's Society of Physics Students chapter, I set its policy and chose events to build a physics and engineering community. At meetings, I made a point to help new members with homework and course advising. The chapter also funded and sent seven members to the 2025 Physics and Astronomy Congress, connecting them with the physics community and graduate schools. I have also served SPS as Secretary and now Treasurer, and served as President of the Carthage Rocketry Club.
@@ -113,7 +113,7 @@ Demo Model Designer · Oct 2025 – Apr 2026
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/hail_mary_models.jpg" title="Project Hail Mary demo model" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">The finished Project Hail Mary demo model packaged to be shipped for presentation at a Yuri's Night Gala</div>
 </div>
 
 - Designed and fabricated a 1:72-scale model of the Hail Mary as described in _Project Hail Mary_ by Andy Weir

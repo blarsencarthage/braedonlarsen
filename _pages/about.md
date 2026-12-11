@@ -164,14 +164,14 @@ To add a slide, copy one <img ...> line. Images are shown whole, so portrait and
 -->
 <div class="reel" id="photo-reel">
   <div class="reel-frame">
-    <img class="reel-slide active" src="{{ '/assets/img/nasa_photo.jpg' | relative_url }}" alt="NASA headshot" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/nasa_shuttle_pose.jpg' | relative_url }}" alt="Space Shuttle trainer at Johnson Space Center" data-caption="placeholder">
+    <img class="reel-slide active" src="{{ '/assets/img/nasa_photo.jpg' | relative_url }}" alt="NASA headshot" data-caption="NASA Portrait from my time as a OSTEM intern">
+    <img class="reel-slide" src="{{ '/assets/img/nasa_shuttle_pose.jpg' | relative_url }}" alt="Space Shuttle trainer at Johnson Space Center" data-caption="Me next to a space shuttle simulator at JSC's Mission Control Center">
     <img class="reel-slide" src="{{ '/assets/img/nasa_group.jpg' | relative_url }}" alt="OSTEM interns at Johnson Space Center" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/mutt_physcon_poster.jpg' | relative_url }}" alt="M.U.T.T. poster at PhysCon 2025" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}" alt="Collegiate Rocket Launch" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/sps_trebuchet.jpg' | relative_url }}" alt="SPS trebuchet" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/physcon_group.jpg' | relative_url }}" alt="Carthage SPS members at PhysCon 2025" data-caption="placeholder">
-    <img class="reel-slide" src="{{ '/assets/img/purdue_group.jpg' | relative_url }}" alt="Group at Purdue University" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/mutt_physcon_poster.jpg' | relative_url }}" alt="M.U.T.T. poster at PhysCon 2025" data-caption="Me next to my poster on computer vision algorithms for MUTT at the 2025 Physics and Astronomy Congress">
+    <img class="reel-slide" src="{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}" alt="Collegiate Rocket Launch" data-caption="Me next to my Tripoli level I cerifacation rocket">
+    <img class="reel-slide" src="{{ '/assets/img/sps_trebuchet.jpg' | relative_url }}" alt="SPS trebuchet" data-caption="SPS's in-house built trebuchet for launching pumpkins 150 ft for our annual harvest hurl event">
+    <img class="reel-slide" src="{{ '/assets/img/physcon_group.jpg' | relative_url }}" alt="Carthage SPS members at PhysCon 2025" data-caption="SPS members attending the 2025 Physics and Astronomy Congress in Denver, CO Left to right: Jordan B., Brookelyn V., Teagan S., Braedon L. (me), Ty S., Skylar F., and Owen B.">
+    <img class="reel-slide" src="{{ '/assets/img/purdue_group.jpg' | relative_url }}" alt="Group at Purdue University" data-caption="SPS members attending the 2025 Cu*IP conference at Purdue University">
     <button class="reel-btn reel-prev" type="button" aria-label="Previous photo">&#8249;</button>
     <button class="reel-btn reel-next" type="button" aria-label="Next photo">&#8250;</button>
   </div>

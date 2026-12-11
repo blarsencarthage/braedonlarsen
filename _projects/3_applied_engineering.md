@@ -56,7 +56,7 @@ importance: 3
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/eng_practice_cart.jpg" title="Prototype warehouse cart" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">The finished prototype from Engineering Practice's warehouse cart project</div>
 </div>
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (your Reflection No. 3, OSU Writing Sample, OSU SoP). Mostly your sentences; connecting lines are new. -->
@@ -73,7 +73,7 @@ Experimentation Lead · EGR 2700 & EGR 2710 · Aug 2024 – May 2025
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_rig.jpg" title="Wheel wear test rig" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">Experimental test aperatus developed for Engineering Practice dubbed "The Wheel Destroyer", to test the rate at which material was lost on the wheels over the same amount of time in testing</div>
 </div>
 
 - Designed and built a custom test rig to measure decay in caster wheel diameter using a 20 lb static load with a fixed time interval for each wheel
@@ -84,7 +84,7 @@ This series of two classes was designed to be a comprehensive engineering projec
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">The graphed data from testing cart wheels, data shows the log of the diameter of the wheel over the amount of time it was tested on the wheel destroyer</div>
 </div>
 
 I did not fully take this lesson into my research at first. Early on in my research on MUTT, my PI, Dr. Crosby, asked me to research the concept of bubble nucleation and determine how it affected the design decisions for the project's tank dimensions. I had not yet taken the upper-level courses much of the work required, but I did the research over the course of a week and came up with my own conclusion about what tank diameters would produce the best reflections for our purposes. Afterwards, I asked him what he thought of my process. He told me that my content was okay, but he needed documentation showing how my understanding progressed, because I had made mistakes in my assumptions of how material coefficients modify reflection for acoustic waves and he couldn't see where they entered. I did have some documentation, but it didn't build a clear picture of the evolution of my thinking over that week.
@@ -101,7 +101,7 @@ EGR 4900 · Aug – Dec 2026 · Advisor: Dr. R. Crowley
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/thesis_cad.png" title="Warm gas thruster test stand CAD" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">CAD Model of my engineering thesis experiment of a Warm Gas Thruster experimental test stand</div>
 </div>
 
 - Designed a benchtop resistojet test stand to measure specific impulse gains in small-scale thrusters under added heat from a gas heat exchanger, and developed a CAD model in Onshape

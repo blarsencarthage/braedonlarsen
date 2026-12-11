@@ -56,7 +56,7 @@ importance: 2
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">MUTT suborbital payload on workbench at JSC undergoing waveform generator testing</div>
 </div>
 
 NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Carthage's Microgravity Lab
@@ -86,7 +86,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/mutt_phase_waves.jpg" title="Acoustic drive signals on the oscilloscope" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">Oscilloscope screen of waveform generator channels from the MUTT suborbital payload</div>
 </div>
 
 - Wrote Python flight software for the experiment flight computer, taking spacecraft inputs over RS-422
@@ -102,7 +102,7 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/mutt_physcon_poster.jpg" title="M.U.T.T. poster at PhysCon 2025" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">Me next to my poster on computer vision algorithms for MUTT at the 2025 Physics and Astronomy Congress</div>
 </div>
 
 **Publications**
@@ -140,7 +140,7 @@ Without gravity, gas and liquid in a tank do not separate on their own, so a spa
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/nasa_shuttle_pose.jpg" title="Space Shuttle trainer at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+  <div class="caption">Me next to a space shuttle simulator at JSC's Mission Control Center</div>
 </div>
 
 The payload's mass, volume, and power limitations ruled out laser-based methods such as holography, leaving optical cameras as the only diagnostic. My first benchtop design used a 20,000 fps high-speed camera to image the wave of nucleation as the acoustic wave traveled through a cuvette of fluid. My measurements disagreed with my predictions. Refraction through the fluid and the cuvette, combined with the unknown depth of each bubble, distorted apparent diameters by over 21%, depending on each bubble's position in the cuvette and the frequency of the acoustic field used to nucleate it. A single camera couldn't separate a bubble's size from its depth, so the planned method for flight would not work.
