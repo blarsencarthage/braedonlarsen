@@ -23,13 +23,29 @@ latest_posts:
   .post-title .font-weight-bold {
     font-weight: inherit;
   }
+  /* Full-width banner: the photo is drawn on a pseudo-element as wide as the window, while the title keeps the normal page margins. */
+  html,
+  body {
+    overflow-x: clip;
+  }
   .post > .post-header {
+    position: relative;
+    isolation: isolate;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .post > .post-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
     background:
       linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
       url("{{ '/assets/img/banner.jpg' | relative_url }}") center 45% / cover no-repeat;
-    border-radius: 8px;
-    padding: 7rem 2rem 1.5rem;
-    margin-bottom: 2rem;
   }
   .post > .post-header .post-title,
   .post > .post-header .post-title span,
@@ -116,7 +132,6 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Computer Programming**
   - Formal coursework lead to projects developing in: Java, C, C#, Swift, Python, and MATLAB
   - Programming and Analysis: Python (NumPy, Pandas, TrackPy, OpenCV, Matplotlib), C, C#, MATLAB (Phased Array Toolbox, Data Plotting), Java, JavaScript (WebUI Design), LabVIEW (LXI Interfacing), Mathematica
-  - Personal projects in plasma simulations undertaken in python using plasmapy
   - Software development of experimental control software for suborbital payload written in Python and C ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
 - **Flight and Embedded Systems**
   - C and Python flight software, Linux, Raspberry Pi, Arduino, Windows IoT Services
@@ -166,7 +181,7 @@ To add a slide, copy one <img ...> line. Images are shown whole, so portrait and
   <div class="reel-frame">
     <img class="reel-slide active" src="{{ '/assets/img/nasa_photo.jpg' | relative_url }}" alt="NASA headshot" data-caption="NASA Portrait from my time as a OSTEM intern">
     <img class="reel-slide" src="{{ '/assets/img/nasa_shuttle_pose.jpg' | relative_url }}" alt="Space Shuttle trainer at Johnson Space Center" data-caption="Me next to a space shuttle simulator at JSC's Mission Control Center">
-    <img class="reel-slide" src="{{ '/assets/img/nasa_group.jpg' | relative_url }}" alt="OSTEM interns at Johnson Space Center" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/nasa_group.jpg' | relative_url }}" alt="OSTEM interns at Johnson Space Center" data-caption="Carthage students at our OSTEM internships at JSC from left to right: Gabe K., Owen B., Braedon L., Juliana A.">
     <img class="reel-slide" src="{{ '/assets/img/mutt_physcon_poster.jpg' | relative_url }}" alt="M.U.T.T. poster at PhysCon 2025" data-caption="Me next to my poster on computer vision algorithms for MUTT at the 2025 Physics and Astronomy Congress">
     <img class="reel-slide" src="{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}" alt="Collegiate Rocket Launch" data-caption="Me next to my Tripoli level I cerifacation rocket">
     <img class="reel-slide" src="{{ '/assets/img/sps_trebuchet.jpg' | relative_url }}" alt="SPS trebuchet" data-caption="SPS's in-house built trebuchet for launching pumpkins 150 ft for our annual harvest hurl event">

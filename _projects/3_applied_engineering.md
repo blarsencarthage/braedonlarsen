@@ -55,13 +55,29 @@ importance: 3
 
 <!-- Banner: the cover photo behind the page title. Swap the image by changing the file name below. -->
 <style>
+  /* Full-width banner: the photo is drawn on a pseudo-element as wide as the window, while the title keeps the normal page margins. */
+  html,
+  body {
+    overflow-x: clip;
+  }
   .post > .post-header {
+    position: relative;
+    isolation: isolate;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .post > .post-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
     background:
       linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
       url("{{ '/assets/img/cover_applied_engineering.jpg' | relative_url }}") center / cover no-repeat;
-    border-radius: 8px;
-    padding: 7rem 2rem 1.5rem;
-    margin-bottom: 2rem;
   }
   .post > .post-header .post-title,
   .post > .post-header .post-description {
@@ -80,7 +96,7 @@ importance: 3
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (your Reflection No. 3, OSU Writing Sample, OSU SoP). Mostly your sentences; connecting lines are new. -->
 
-Throughout my time at Carthage I have stood out as a double major in physics and applied engineering. This portfolio discusses how working within a physics degree has shaped me, but equally as important to the person I am nearing the end of college is my work in engineering. There have been several impactful experiences in engineering that have taught me lessons I would have never learned in physics. The first major experience that comes to my mind is the Engineering Practice courses taught by Dr. Lavorata.
+This portfolio discusses how working within a physics degree has shaped me, but equally as important to the person I am nearing the end of college is my work in engineering. There have been several impactful experiences in engineering that have taught me lessons I would have never learned in physics. The first major experience that comes to my mind is the Engineering Practice courses taught by Dr. Lavorata.
 
 </div>
 </div>
@@ -110,6 +126,8 @@ I did not fully take this lesson into my research at first. Early on in my resea
 
 Skipping thorough documentation of my reasoning helped me get to an answer faster, which works in courses where the ideas are presented in approachable chunks. For research, however, I needed that documentation to go back and understand how I arrived at my conclusions. After this, I began organizing my knowledge by writing down or dictating my thoughts as I have them, and then revising my notes to build my knowledge on the subject. I have found that in research, depending on the environment, projects can get less structured and more chaotic, and there is less motivation to keep up with documentation practices. Because of this, I make it my effort to document thoroughly and effectively, so that beyond my own time on a particular project, my work is remembered and accessible to others. Having to write out processes or ideas also gives a different perspective for sanity-checking than when the idea is only in your head. Engineering documentation can slow you down in some ways, but it helps ensure you never have to backtrack over yourself.
 
+These courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
+
 </div>
 </div>
 
@@ -128,14 +146,12 @@ EGR 4900 · Aug – Dec 2026 · Advisor: Dr. R. Crowley
 
 - Designed a benchtop resistojet test stand to measure specific impulse gains in small-scale thrusters under added heat from a gas heat exchanger, and developed a CAD model in Onshape
 - Designed a custom copper-block heat exchanger to improve the specific impulse of the exhaust gas
-- Constrained the system to produce ~10 N of thrust using a mass flow rate of 14 g/s at 250 psig input pressure
-- Predicted an 8.6% improvement in exhaust specific impulse after engaging the heat exchanger, based on flow and heat-transfer calculations
+- Constrained the system to produce ~10 N of thrust using a mass flow rate of 19 g/s at a chamber pressure of 130 psig
+- Predicted a 6.9% improvement in exhaust specific impulse after engaging the heat exchanger, based on flow and heat-transfer calculations
 
-My engineering thesis brought these lessons together. Working in JSC's Propulsion Systems branch, I rebuilt a propellant gauging test stand for the Intuitive Machines IM-3 lunar lander, and this project led me to choose and independently design a warm-gas (electrothermal) thruster test stand for my thesis. The stand is designed to measure the specific impulse gain from heating the propellant before it reaches the nozzle. I sized the heater as a copper-block heat exchanger and chose a thrust of ~10 N, and my flow and heat-transfer model predicted an 8.6% gain in specific impulse. As the first project where I had to take requirements and make a quantitative prediction on my own, it taught me about both defending design decisions and thermal propulsion, specifically how much performance comes from adding energy to propellant.
+My engineering thesis built on this experience with a project of my own. Working in JSC's Propulsion Systems branch, I rebuilt a propellant gauging test stand for the Intuitive Machines IM-3 lunar lander, and this project led me to choose and independently design a warm-gas (electrothermal) thruster test stand for my thesis. The stand is designed to measure the specific impulse gain from heating the propellant before it reaches the nozzle. I sized the heater as a copper-block heat exchanger and chose a thrust of ~10 N, and my flow and heat-transfer model predicted a 6.9% gain in specific impulse. As the first project where I had to take requirements and make a quantitative prediction on my own, it taught me about both defending design decisions and thermal propulsion, specifically how much performance comes from adding energy to propellant.
 
 <i class="fa-solid fa-file-pdf"></i> [Engineering thesis final report: Development of a "Warm" Gas Thruster Test Stand (PDF)]({{ '/assets/pdf/larsen_thesis_final_report.pdf' | relative_url }})
-
-As a physicist, these courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
 
 </div>
 </div>

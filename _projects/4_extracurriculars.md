@@ -2,7 +2,7 @@
 layout: page
 title: "Extracurricular Projects"
 role: "WSGC Collegiate Rocket Launch Team Lead · Society of Physics Students Officer · Space for Teachers Project Hail Mary Design Challenge"
-description: "Outside of academics and research, I have taken on roles with three goals: building a community of scientists and engineers as an officer of Carthage's Society of Physics Students (SPS) chapter, gaining design and project management experience as team lead for the WSGC Collegiate Rocket Launch (CRL), and teaching the next generation through an outreach collaboration with Space for Teachers."
+description: "Outside of academics and research, I have taken on roles with three goals: building a community of scientists and engineers as an officer of Carthage's Society of Physics Students (SPS) chapter, gaining design and project management experience as team lead for the WSGC Collegiate Rocket Launch (CRL), and supporting science education by building a demonstration model for a Space for Teachers design challenge."
 img: assets/img/cover_extracurriculars.jpg
 permalink: /portfolio/extracurriculars/
 importance: 4
@@ -55,13 +55,29 @@ importance: 4
 
 <!-- Banner: the cover photo behind the page title. Swap the image by changing the file name below. -->
 <style>
+  /* Full-width banner: the photo is drawn on a pseudo-element as wide as the window, while the title keeps the normal page margins. */
+  html,
+  body {
+    overflow-x: clip;
+  }
   .post > .post-header {
+    position: relative;
+    isolation: isolate;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .post > .post-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
     background:
       linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
       url("{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}") center / cover no-repeat;
-    border-radius: 8px;
-    padding: 7rem 2rem 1.5rem;
-    margin-bottom: 2rem;
   }
   .post > .post-header .post-title,
   .post > .post-header .post-description {
@@ -82,9 +98,9 @@ importance: 4
 
 Throughout my undergraduate years, I made myself a leader people could come to in and out of the lab. My mentor at Carthage, Dr. Crosby, believes that more people are qualified to do research than get the chance to, so he helps everyone he can reach their research goals, as long as they put in the effort on their end. I share that belief because I have walked that path myself, and I have tried to give others the same chance through my extracurriculars.
 
-These roles also taught me my limits. In Spring 2026 I was leading the Collegiate Rocket Launch team, serving as president of both the Society of Physics Students and the Rocketry Club, and preparing MUTT for its Flight Readiness Review, and I split my time across all of them instead of giving any one my full attention. I learned that even though I can manage a busy schedule and complete deliverables on time, too many vastly different tasks are more than I can handle well. This semester, I chose to pass leadership of the rocket team to other members and step back into an advisory role. With fewer commitments to split my attention among, I produce higher-quality work on each of them.
+These roles also taught me my limits. In Spring 2026 I was leading the Collegiate Rocket Launch team, serving as president of both the Society of Physics Students and the Rocketry Club, and preparing MUTT for its Flight Readiness Review, and I split my time across all of them instead of giving any one my full attention. I learned that even though I can manage a busy schedule and complete deliverables on time, too many vastly different tasks are more than I can handle well. In Fall 2026, I chose to pass leadership of the rocket team to other members and step back into an advisory role. With fewer commitments to split my attention among, I produce higher-quality work on each of them.
 
-My goal after a PhD is to lead research in propulsion, and I want to run a research group the way I ran these teams, making sure new engineers understand the whys and hows of both the design and the project. I believe academia has a duty to the people within it, to help our fields grow and to make sure everyone who can be a researcher has the chance to be one.
+My long-term goal is to lead research in propulsion, and I want to run a research group the way I ran these teams, making sure new engineers understand the whys and hows of both the design and the project. I believe academia has a duty to the people within it, to help our fields grow and to make sure everyone who can be a researcher has the chance to be one.
 
 </div>
 </div>
@@ -148,7 +164,7 @@ Demo Model Designer · Oct 2025 – Apr 2026
 - Tested the fabricated model with a 1 meter tether length spinning at 3 RPM, using a variable center-of-mass ring adjusted for modular weight placement
 - Wrote the operating manual and documentation for the demo model for presentation at a Yuri's Night gala in Los Angeles, CA
 
-placeholder
+I designed and built a 1:72-scale demonstration model for the Space for Teachers Project Hail Mary Design Challenge, which shows teachers how two tethered masses rotating about their center of mass produce a known centrifugal acceleration.
 
 </div>
 </div>
