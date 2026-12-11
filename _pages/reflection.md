@@ -6,63 +6,25 @@ nav: true
 nav_order: 3
 ---
 
-<!-- First paragraphs: Reflection Piece No. 1. Then the Carthage Milestones short essay. -->
-
-<!-- Layout: each section is two columns, images on one side and text on the other (sides alternate by section).
-     The text column is always the same width and never wraps under an image. On phones the columns stack. -->
+<!-- Banner: the photo of me presenting behind the page title (same photo as the Home banner). -->
 <style>
-  .sec-row {
-    display: flex;
-    gap: 2rem;
-    align-items: flex-start;
-    margin: 0.5rem 0 1rem;
+  .post > .post-header {
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url("{{ '/assets/img/banner.jpg' | relative_url }}") center / cover no-repeat;
+    border-radius: 8px;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
   }
-  .sec-row.media-right {
-    flex-direction: row-reverse;
-  }
-  .sec-media {
-    flex: 0 0 38%;
-    max-width: 38%;
-  }
-  .sec-media figure {
-    margin-bottom: 0.25rem;
-    text-align: center;
-  }
-  .sec-media img {
-    max-height: 440px;
-    width: auto !important;
-    max-width: 100%;
-  }
-  .sec-media .caption {
-    margin-bottom: 1.25rem;
-  }
-  .sec-text {
-    flex: 1 1 0;
-    min-width: 0;
-  }
-  @media (max-width: 768px) {
-    .sec-row,
-    .sec-row.media-right {
-      flex-direction: column;
-    }
-    .sec-media {
-      flex-basis: auto;
-      max-width: 100%;
-      width: 100%;
-    }
+  .post > .post-header .post-title,
+  .post > .post-header .post-description {
+    color: #fff !important;
   }
 </style>
 
-## Capstone Reflection
+<!-- First paragraphs: Reflection Piece No. 1. Then the Carthage Milestones short essay. -->
 
-<div class="sec-row media-left">
-  <div class="sec-media">
-    {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-    {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
-    <div class="caption">placeholder</div>
-  </div>
-  <div class="sec-text" markdown="1">
+## Capstone Reflection
 
 The goal of my portfolio is to provide a intuitive and approachable summary of who I am as a researcher and as a professional. I want to show who I am in a extended format that any potential employer, coworker, or other potential professional contact can take and digest who I am and what I have done. The biggest section I will want to include will be large projects and research, I want to inform the reader of both the hard research skills I have in particular fields, and in soft skills like project management, teamwork, document preparation, etc. Apart from projects, I also want to display where I have been and what I have done to get where I am, things to show how much I have worked and where I have worked to get to where I am.
 
@@ -77,6 +39,3 @@ Looking back on my freshman year, I specifically remember that my experience in 
 Having made this decision I have then changed my view to work towards understanding how to succeed beyond a classroom. This has lead to me spending much of my remaining career as a undergraduate in various research projects. Which culminated in my research into data analysis techniques for the MUTT project under Dr. Kevin Crosby, which has given me the opportunity to preform original research in a unique topic.
 
 placeholder
-
-  </div>
-</div>
