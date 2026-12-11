@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /reflection/
-title: reflection
+title: Reflection
 nav: true
 nav_order: 3
 ---

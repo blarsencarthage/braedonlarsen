@@ -1,6 +1,6 @@
 ---
 layout: page
-title: portfolio
+title: Portfolio
 permalink: /portfolio/
 description: placeholder
 nav: true
@@ -8,16 +8,16 @@ nav_order: 1
 dropdown: true
 children:
   # The Portfolio menu. When you add a project in _projects/, add a line here with its title and permalink.
-  - title: overview
+  - title: Overview
     permalink: /portfolio/
   - title: divider
   - title: In-Class Work
     permalink: /portfolio/in-class-work/
-  - title: M.U.T.T.
+  - title: 2025 & 2026 OSTEM Internships - Microgravity Ullage Trapping Technology
     permalink: /portfolio/mutt/
-  - title: Applied Engineering
+  - title: Applied Engineering Degree
     permalink: /portfolio/applied-engineering/
-  - title: Extracurriculars
+  - title: Extracurricular Projects
     permalink: /portfolio/extracurriculars/
 ---
 

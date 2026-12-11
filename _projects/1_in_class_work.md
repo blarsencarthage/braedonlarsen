@@ -3,7 +3,7 @@ layout: page
 title: "In-Class Work"
 role: "PHY2300 Modern Physics"
 description: "placeholder"
-img: assets/img/lecture_solar_fusion.png
+img: assets/img/cover_in_class.jpg
 permalink: /portfolio/in-class-work/
 importance: 1
 ---
@@ -33,6 +33,22 @@ importance: 1
       width: 100%;
       margin: 1rem 0;
     }
+  }
+</style>
+
+<!-- Banner: the cover photo behind the page title. Swap the image by changing the file name below. -->
+<style>
+  .post > .post-header {
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url("{{ '/assets/img/cover_in_class.jpg' | relative_url }}") center / cover no-repeat;
+    border-radius: 8px;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .post > .post-header .post-title,
+  .post > .post-header .post-description {
+    color: #fff !important;
   }
 </style>
 

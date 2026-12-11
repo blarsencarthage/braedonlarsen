@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /blog/
-title: newsletter
+title: Newsletter
 nav: true
 nav_order: 4
 pagination:

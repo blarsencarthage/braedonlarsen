@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Extracurriculars"
+title: "Extracurricular Projects"
 role: "WSGC Collegiate Rocket Launch Team Lead · Society of Physics Students President · Rocketry Club President"
 description: "placeholder"
-img: assets/img/rocket_launch.jpg
+img: assets/img/cover_extracurriculars.jpg
 permalink: /portfolio/extracurriculars/
 importance: 4
 ---
@@ -36,6 +36,22 @@ importance: 4
   }
 </style>
 
+<!-- Banner: the cover photo behind the page title. Swap the image by changing the file name below. -->
+<style>
+  .post > .post-header {
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url("{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}") center / cover no-repeat;
+    border-radius: 8px;
+    padding: 7rem 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .post > .post-header .post-title,
+  .post > .post-header .post-description {
+    color: #fff !important;
+  }
+</style>
+
 ## Overview
 
 <div class="fig-left">
@@ -56,6 +72,11 @@ placeholder
 Throughout my undergraduate years, I made myself a leader people could come to in and out of the lab. My mentor at Carthage, Dr. Crosby, believes that more people are qualified to do research than get the chance to, so he helps everyone he can reach their research goals, as long as they put in the effort on their end. I share that belief because I have walked that path myself, and I have tried to give others the same chance through my extracurriculars.
 
 As team lead for Carthage's Wisconsin Space Grant Consortium Collegiate Rocket Launch team, I led members with no experience in rocketry or, for many, in any engineering project. Through group discussions and feedback on new members' work, I made the team a place where people learned the whys of engineering design and not just the hows. The team built and launched a rocket that met the project's active control criteria.
+
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/sps_trebuchet.jpg" title="SPS trebuchet" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
 
 As President of Carthage's Society of Physics Students chapter, I set its policy and chose events to build a physics and engineering community. At meetings, I made a point to help new members with homework and course advising. The chapter also funded and sent seven members to the 2025 Physics and Astronomy Congress, connecting them with the physics community and graduate schools. I have also served SPS as Secretary and now Treasurer, and served as President of the Carthage Rocketry Club.
 

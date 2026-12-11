@@ -1,6 +1,6 @@
 ---
 layout: about
-title: home
+title: Home
 permalink: /
 subtitle: B.S. Physics · B.A. Applied Engineering · Minor in Mathematics · Carthage College
 
@@ -60,7 +60,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 ### Transferable Skills
 
 - **Communication**
-  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurriculars]({{ '/portfolio/extracurriculars/' | relative_url }}))
+  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Projects]({{ '/portfolio/extracurriculars/' | relative_url }}))
 - **Presentation Skills**
   - Prepared and presented formal oral and poster presentations for academic conferences
   - Prepared lectures to be given in class as part of both ([In-Class Work]({{ '/portfolio/in-class-work/' | relative_url }}))
@@ -76,7 +76,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Engineering Design**
   - Familiar with multiple different CAD software for drafting and design of parts
   - CAD: SOLIDWORKS, Autodesk Fusion and Inventor, Onshape, KiCad
-  - Knowledge of engineering documentation and report writing ([Applied Engineering]({{ '/portfolio/applied-engineering/' | relative_url }}))
+  - Knowledge of engineering documentation and report writing ([Applied Engineering Degree]({{ '/portfolio/applied-engineering/' | relative_url }}))
 - **Computer Programming**
   - Formal coursework lead to projects developing in: Java, C, C#, Swift, Python, and MATLAB
   - Programming and Analysis: Python (NumPy, Pandas, TrackPy, OpenCV, Matplotlib), C, C#, MATLAB (Phased Array Toolbox, Data Plotting), Java, JavaScript (WebUI Design), LabVIEW (LXI Interfacing), Mathematica
