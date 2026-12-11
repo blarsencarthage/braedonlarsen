@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "2025 & 2026 OSTEM Internships - Microgravity Ullage Trapping Technology"
-role: "2025 NASA OSTEM MOSAICS Intern · Johnson Space Center, Houston, TX · Jun 2025 – Aug 2025"
-description: "placeholder"
+title: "2025 & 2026 NASA OSTEM Internships – Microgravity Ullage Trapping Technology"
+role: "NASA OSTEM MOSAICS Intern · Summer 2025 & 2026 · Johnson Space Center, Houston, TX"
+description: "During both summer internships, I worked in the Propulsion Systems Branch at NASA's Johnson Space Center on Microgravity Ullage Trapping Technology (MUTT), a suborbital payload that uses ultrasound to separate gas from liquid propellant in microgravity. I developed computer vision algorithms to measure bubbles, programmed the payload's flight software, and designed its optical diagnostics. These internships exposed me to placeholder."
 img: assets/img/cover_mutt.jpg
 permalink: /portfolio/mutt/
 importance: 2
@@ -52,45 +52,74 @@ importance: 2
   }
 </style>
 
-## Overview
+## Project Overview
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
 </div>
 
-placeholder
+NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Carthage's Microgravity Lab
+
+**Project goal:** Use a phased array of ultrasonic transducers to generate a pressure null that traps gas nucleated from liquid propellant, creating phase separation of liquid and gas in microgravity for refueling operations.
 
 <div class="fig-clear"></div>
 
 <hr>
 
-## What I Did
+## 2025: Modeling and 2D Analysis
 
 <div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/mutt_bubble_tracking.png" title="Bubble tracking with TrackPy" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
 </div>
 
-NASA Techleap Prize Project (Project ongoing at Carthage)
-
-- Extended theoretical models of acoustic fluid dynamics to predict resonant bubble nucleation behavior in microgravity environments
-- Developed Python-based computer vision tools using TrackPy and OpenCV to extract quantitative data from experimental video footage of bubble dynamics
-- Performed COMSOL Multiphysics simulations of pressure wave propagation in microgravity fluids to validate theoretical derivations
-- Designed data acquisition subsystems and refined payload requirements for future sub-orbital flight experiments
+- Developed theoretical models of single-bubble behavior of nucleated gas volume within a tank of FC-72 with ultrasonic acoustic fields propagating through it
+- Determined early sizing constraints for the upper experimental compartment and data collection systems, based on predicted bubble size, dissolved gas volume, and payload size limits
+- Developed 2D bubble position and size analysis in Python using TrackPy and OpenCV to feed design decisions
 
 <div class="fig-clear"></div>
 
 <hr>
 
-## Results
+## 2026: Flight Software and 3D Analysis
 
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/mutt_phase_waves.jpg" title="Acoustic drive signals on the oscilloscope" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
 </div>
 
-placeholder
+- Wrote Python flight software for the experiment flight computer, taking spacecraft inputs over RS-422
+- Commanded the relay power distribution board and arbitrary waveform generators, sequencing subsystem power-up and experiment start from the flight timeline
+- Extended data analysis to determine 3D bubble size and position in the cylindrical tank from optical cameras using multiple camera perspectives
+- Developed a resonant-radiation-force model of a 100 kHz phased-array acoustic trap to predict pressure-null generation locations inside a bounded model of the tank
+
+<div class="fig-clear"></div>
+
+<hr>
+
+## Presentations & Publications
+
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/mutt_physcon_poster.jpg" title="M.U.T.T. poster at PhysCon 2025" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
+**Publications**
+
+- Wheeler, J. L., Brown, J. W., Romero-Calvo, Á., Bonnett, O., Farmer, S., **Larsen, B.**, Alvarez, J., and Crosby, K., "Acoustic Ullage Management for Microgravity Tank Venting: Design, Modeling, and Preliminary Experiments," _AIAA SciTech 2027 Forum_, Orlando, FL, Jan. 2027. (Accepted)
+- **Larsen, B.**, and Crosby, K., "MUTT Optics and Data Analysis Techniques," _JURPA_ (in preparation)
+
+**Presentations**
+
+- **Larsen, B.**, and Crosby, K., "Geometric Feature Finding for 3D Bubble Localization in Acoustic Microgravity Phase-Separation" — Midstates Undergraduate Research Symposium, St. Louis, MO · Nov 2026
+- EP Branch Intern Exit Presentations, EP4 Intern Exit Pitch — Houston, TX · Aug 2026
+- Alvarez, J., Bonnett, O., Klinepeter, G., and **Larsen, B.**, "Development of a Suborbital Payload for Acoustic Phase Separation" — MOSAICS Student Symposium, Houston, TX · Jul 2026
+- Flight Readiness Review, Microgravity Ullage Trapping Technology, NASA TechLeap Review Panel — Atlanta, GA · May 2026
+- Critical Design Review, Microgravity Ullage Trapping Technology, NASA TechLeap Review Panel — Kenosha, WI · Jan 2026
+- **Larsen, B.**, Bonnett, O., and Crosby, K., "Applying the Crocker-Grier Feature Finding Algorithm for Data Analysis of Resonant Acoustic Control of Dissolved-Gas Nucleation for Propellant Transfer Operations" — Physics and Astronomy Congress (PhysCon), Denver, CO · Oct 2025
+- OSTEM Intern Exit Presentation, Microgravity Ullage Trapping Technology EP4 Progress Update — Houston, TX · Aug 2025
+- Alvarez, J., Bonnett, O., Farmer, S., Farr, S., and **Larsen, B.**, "Acoustic Phase Separation for In-Space Refueling" — MOSAICS Student Symposium, Houston, TX · Jul 2025
 
 <div class="fig-clear"></div>
 
@@ -100,7 +129,7 @@ placeholder
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (OSU SoP, GT Short Answers, OSU Writing Sample). Mostly your sentences; connecting lines are new. -->
 
-<div class="fig-right">
+<div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/nasa_group.jpg" title="OSTEM interns at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
 </div>
@@ -109,17 +138,12 @@ My most formative research experience has been Microgravity Ullage Trapping Tech
 
 Without gravity, gas and liquid in a tank do not separate on their own, so a spacecraft cannot vent gas without also losing propellant. MUTT investigates the viability of using an ultrasonic phased array to produce a pressure trap within the fluid of a propellant tank long enough to hold nucleated gas, inducing phase separation in microgravity so that gas can be vented during refueling. My PI, Dr. Crosby, had me develop the diagnostics that would verify trapping in microgravity, program the Python flight software for the payload, and help develop simulations of the acoustic field.
 
-<div class="fig-left">
+<div class="fig-right">
   {% include figure.liquid loading="lazy" path="assets/img/nasa_shuttle_pose.jpg" title="Space Shuttle trainer at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
 </div>
 
 The payload's mass, volume, and power limitations ruled out laser-based methods such as holography, leaving optical cameras as the only diagnostic. My first benchtop design used a 20,000 fps high-speed camera to image the wave of nucleation as the acoustic wave traveled through a cuvette of fluid. My measurements disagreed with my predictions. Refraction through the fluid and the cuvette, combined with the unknown depth of each bubble, distorted apparent diameters by over 21%, depending on each bubble's position in the cuvette and the frequency of the acoustic field used to nucleate it. A single camera couldn't separate a bubble's size from its depth, so the planned method for flight would not work.
-
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/mutt_physcon_poster.jpg" title="M.U.T.T. poster at PhysCon 2025" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
-</div>
 
 I redesigned the flight system around multiple synchronized cameras and the tank's known geometry. Using a ray-tracing model to account for the system's refraction, I reconstructed each bubble's 3D position, corrected the sizes of 0.03 to 0.1 mm bubbles against calibration targets of known diameter, and mapped how the error grows with occlusion and distance from the cameras. I have presented this research at PhysCon and Midstates, and presented MUTT's Critical Design Review and Flight Readiness Review to NASA's TechLeap review panel. This methodology is the basis of a first-author paper in preparation and appears in a co-authored AIAA SciTech 2027 paper on the broader project.
 

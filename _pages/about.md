@@ -135,7 +135,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
   - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Projects]({{ '/portfolio/extracurriculars/' | relative_url }}))
 - **Presentation Skills**
   - Prepared and presented formal oral and poster presentations for academic conferences
-  - Prepared lectures to be given in class as part of both ([In-Class Work]({{ '/portfolio/in-class-work/' | relative_url }}))
+  - Prepared lectures to be given in class as part of both ([Academic Work and Teaching]({{ '/portfolio/in-class-work/' | relative_url }}))
 - **Teaching**
   - Undertaken preceptor role for upper level physics courses teaching peers additional content and tutoring gaps in knowledge from lecture
 - **Independent Learning**
@@ -170,6 +170,8 @@ To add a slide, copy one <img ...> line. Images are shown whole, so portrait and
     <img class="reel-slide" src="{{ '/assets/img/mutt_physcon_poster.jpg' | relative_url }}" alt="M.U.T.T. poster at PhysCon 2025" data-caption="placeholder">
     <img class="reel-slide" src="{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}" alt="Collegiate Rocket Launch" data-caption="placeholder">
     <img class="reel-slide" src="{{ '/assets/img/sps_trebuchet.jpg' | relative_url }}" alt="SPS trebuchet" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/physcon_group.jpg' | relative_url }}" alt="Carthage SPS members at PhysCon 2025" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/purdue_group.jpg' | relative_url }}" alt="Group at Purdue University" data-caption="placeholder">
     <button class="reel-btn reel-prev" type="button" aria-label="Previous photo">&#8249;</button>
     <button class="reel-btn reel-next" type="button" aria-label="Next photo">&#8250;</button>
   </div>

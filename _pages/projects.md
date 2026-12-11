@@ -11,9 +11,9 @@ children:
   - title: Overview
     permalink: /portfolio/
   - title: divider
-  - title: In-Class Work
+  - title: Academic Work and Teaching
     permalink: /portfolio/in-class-work/
-  - title: 2025 & 2026 OSTEM Internships - Microgravity Ullage Trapping Technology
+  - title: "2025 & 2026 NASA OSTEM Internships – Microgravity Ullage Trapping Technology"
     permalink: /portfolio/mutt/
   - title: Applied Engineering Degree
     permalink: /portfolio/applied-engineering/
