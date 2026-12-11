@@ -102,6 +102,13 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Literature Research**
   - Developed research hypotheses and searched to find suitable pieces of literature and extract pertinent information from them on multiple occasions.
 
+## Contact Me
+
+| Email       | Phone       |
+| :---------- | :---------- |
+| placeholder | placeholder |
+
 <div style="max-width: 640px; margin: 2rem auto 0;">
   {% include figure.liquid loading="lazy" path="assets/img/nasa_photo.jpg" title="Braedon Larsen" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>

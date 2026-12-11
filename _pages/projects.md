@@ -2,6 +2,7 @@
 layout: page
 title: portfolio
 permalink: /portfolio/
+description: placeholder
 nav: true
 nav_order: 1
 dropdown: true

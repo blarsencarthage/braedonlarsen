@@ -2,9 +2,70 @@
 layout: page
 title: "In-Class Lectures"
 role: "PHY2300 Modern Physics"
+description: "placeholder"
+img: assets/img/lecture_solar_fusion.png
 permalink: /portfolio/in-class-lectures/
 importance: 2
 ---
+
+<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<style>
+  .fig-left,
+  .fig-right {
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+  .fig-left {
+    float: left;
+    margin-right: 1.5rem;
+  }
+  .fig-right {
+    float: right;
+    margin-left: 1.5rem;
+  }
+  .fig-clear {
+    clear: both;
+  }
+  @media (max-width: 576px) {
+    .fig-left,
+    .fig-right {
+      float: none;
+      width: 100%;
+      margin: 1rem 0;
+    }
+  }
+</style>
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
+placeholder
+
+<div class="fig-clear"></div>
+
+## What I Did
+
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
+placeholder
+
+<div class="fig-clear"></div>
+
+## Results
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
+placeholder
+
+<div class="fig-clear"></div>
 
 ## Reflection
 
@@ -12,10 +73,22 @@ importance: 2
 
 Throughout my time at Carthage, one thing I am very fortunate to have gotten a lot of experience with is giving oral presentations, as in-class presentations, as lectures given to a class, and later as research presentations.
 
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/lecture_coulomb_barrier.png" title="Overcoming the Coulomb barrier slide" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
 My sophomore year I was taking PHY2300 Modern Physics, and one of the final deliverables for this course was a 20 minute in-class lecture delivered on a modern physics topic not covered in class. We were expected to go out and independently research, comprehend, and prepare this lecture. My particular topic was a conceptual understanding of the nuclear physics necessary to understand how nuclear fusion works.
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/lecture_solar_fusion.png" title="Solar fusion slide" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">Here is one of the final slides from the lecture that I put together. This slide takes all of the previous topics of the presentation and combines them together to create a final example of how solar fusion works and the energies involved.</div>
+</div>
 
 This project was significant, as it was my first major independent solo project with the primary goal of teaching a topic to a room full of people. From both preparing and giving this lecture, I was better able to understand the differences between simply knowing a topic and being able to teach it. Being able to teach a topic requires a far more comprehensive understanding than if you are learning a topic yourself or in a class. You need to understand the topic on a "general" or abstract level, which will allow you to use multiple different metaphors and examples to teach and explain with. This is opposed to how I used to learn more complicated topics, where my knowledge would be reliant on metaphors, with my thinking of the topic rigid to how I learned it. Instead, pushing myself to "learn better" led me to disconnect my understanding from those metaphors.
 
 I built on this as a preceptor in the physics department, which is my primary teaching experience and which I sought out to prepare for teaching in graduate school. In an upper-level classical mechanics course for physics majors, I ran my own precept sessions, giving lectures and answering questions. During my preceptorship, I was also asked to help tutor sections of algebra-based physics while the professor was away. I worked with multiple students who proclaimed that they didn't like or want to do "math". Working with them, I had to change my approach to teaching and realize that physics isn't just the "math" behind equations. I adjusted the lessons to talk about the concepts only and slowly introduced the math over time, adding one quantity after another until they understood the concept not through math but through the intuition of examples.
 
 The same skills carried into presenting my research. I have presented MUTT at PhysCon as a poster and at Midstates as an oral presentation, at the MOSAICS conference during both of my NASA internships, and in MUTT's Critical Design Review and Flight Readiness Review to NASA's TechLeap review panel. Each audience needed a different explanation of the same work. Through teaching, I learned how to adapt an explanation for different students, and the level of understanding needed to teach a topic well, which is the same level of understanding I need to explain my research to people outside of it.
+
+<div class="fig-clear"></div>

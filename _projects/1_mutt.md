@@ -2,16 +2,55 @@
 layout: page
 title: "Microgravity Ullage Trapping Technology (M.U.T.T.)"
 role: "2025 NASA OSTEM MOSAICS Intern · Johnson Space Center, Houston, TX · Jun 2025 – Aug 2025"
+description: "placeholder"
 img: assets/img/microgravity_payload_bench.jpg
 permalink: /portfolio/mutt/
 importance: 1
 ---
 
-<div style="max-width: 720px; margin: 1.5rem auto;">
-  {% include figure.liquid loading="eager" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
+<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<style>
+  .fig-left,
+  .fig-right {
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+  .fig-left {
+    float: left;
+    margin-right: 1.5rem;
+  }
+  .fig-right {
+    float: right;
+    margin-left: 1.5rem;
+  }
+  .fig-clear {
+    clear: both;
+  }
+  @media (max-width: 576px) {
+    .fig-left,
+    .fig-right {
+      float: none;
+      width: 100%;
+      margin: 1rem 0;
+    }
+  }
+</style>
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>
 
+placeholder
+
+<div class="fig-clear"></div>
+
 ## What I Did
+
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/mutt_bubble_tracking.png" title="Bubble tracking with TrackPy" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
 
 NASA Techleap Prize Project (Project ongoing at Carthage)
 
@@ -20,9 +59,18 @@ NASA Techleap Prize Project (Project ongoing at Carthage)
 - Performed COMSOL Multiphysics simulations of pressure wave propagation in microgravity fluids to validate theoretical derivations
 - Designed data acquisition subsystems and refined payload requirements for future sub-orbital flight experiments
 
-<div style="max-width: 720px; margin: 1.5rem auto;">
-  {% include figure.liquid loading="eager" path="assets/img/mutt_bubble_tracking.png" title="Bubble tracking with TrackPy" class="img-fluid rounded z-depth-1" %}
+<div class="fig-clear"></div>
+
+## Results
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>
+
+placeholder
+
+<div class="fig-clear"></div>
 
 ## Reflection
 
@@ -39,3 +87,5 @@ I redesigned the flight system around multiple synchronized cameras and the tank
 The simulations taught me a second lesson. Using COMSOL Multiphysics to model acoustic fields, I had to understand the parameters I entered, but the underlying "math engine" that drives my model's results stayed behind the curtain for me as the end user. This failed me when my model showed massive, unexpected pressure amplitudes I couldn't account for. I ultimately found that the way COMSOL calculated reflections compounded, leading to a vast overestimate. Since then, rather than simulating an entire system or proposed design, I first ask what key questions a model must answer and how to constrain its variables with the simplest model.
 
 This work built what I consider my strongest skills, developing diagnostic tools for environments where observation is difficult and combining those observations with predictions based on simulations and models. I have met disagreement between measurement and prediction many times since, and when measurements fall outside a prediction's expected bounds, I use the disagreement to find what the prediction missed. MUTT also left me with questions, such as whether a hydrophone could measure the acoustic field directly rather than reconstructing it from bubble behavior, without perturbing the field it measures. These questions were outside the scope of the project, and they are a large part of why I want to pursue a PhD, where I can own the full scope of a project, learn to ask and answer my own questions and judge which ones matter, and have the time to fully study them.
+
+<div class="fig-clear"></div>

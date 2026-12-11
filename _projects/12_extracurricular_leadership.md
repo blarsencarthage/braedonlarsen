@@ -2,14 +2,48 @@
 layout: page
 title: "Extracurricular Leadership"
 role: "WSGC Collegiate Rocket Launch Team Lead · Society of Physics Students President · Rocketry Club President"
+description: "placeholder"
 img: assets/img/rocket_launch.jpg
 permalink: /portfolio/extracurricular-leadership/
 importance: 4
 ---
 
-<div style="max-width: 720px; margin: 1.5rem auto;">
-  {% include figure.liquid loading="eager" path="assets/img/rocket_launch.jpg" title="image" class="img-fluid rounded z-depth-1" %}
+<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<style>
+  .fig-left,
+  .fig-right {
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+  .fig-left {
+    float: left;
+    margin-right: 1.5rem;
+  }
+  .fig-right {
+    float: right;
+    margin-left: 1.5rem;
+  }
+  .fig-clear {
+    clear: both;
+  }
+  @media (max-width: 576px) {
+    .fig-left,
+    .fig-right {
+      float: none;
+      width: 100%;
+      margin: 1rem 0;
+    }
+  }
+</style>
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/rocket_launch.jpg" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>
+
+placeholder
+
+<div class="fig-clear"></div>
 
 ## Reflection
 
@@ -24,3 +58,5 @@ As President of Carthage's Society of Physics Students chapter, I set its policy
 These roles also taught me my limits. In Spring 2026 I was leading the Collegiate Rocket Launch team, serving as president of both the Society of Physics Students and the Rocketry Club, and preparing MUTT for its Flight Readiness Review, and I split my time across all of them instead of giving any one my full attention. I learned that even though I can manage a busy schedule and complete deliverables on time, too many vastly different tasks are more than I can handle well. This semester, I chose to pass leadership of the rocket team to other members and step back into an advisory role. With fewer commitments to split my attention among, I produce higher-quality work on each of them.
 
 My goal after a PhD is to lead research in propulsion, and I want to run a research group the way I ran these teams, making sure new engineers understand the whys and hows of both the design and the project. I believe academia has a duty to the people within it, to help our fields grow and to make sure everyone who can be a researcher has the chance to be one.
+
+<div class="fig-clear"></div>

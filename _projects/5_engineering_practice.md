@@ -2,23 +2,70 @@
 layout: page
 title: "Engineering Practice I & II"
 role: "Experimentation Lead · EGR 2700 & EGR 2710 Cumulative Project"
+description: "placeholder"
 img: assets/img/eng_practice_cart.jpg
 permalink: /portfolio/engineering-practice/
 importance: 3
 ---
 
-<div style="max-width: 720px; margin: 1.5rem auto;">
-  {% include figure.liquid loading="eager" path="assets/img/eng_practice_cart.jpg" title="image" class="img-fluid rounded z-depth-1" %}
+<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<style>
+  .fig-left,
+  .fig-right {
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+  .fig-left {
+    float: left;
+    margin-right: 1.5rem;
+  }
+  .fig-right {
+    float: right;
+    margin-left: 1.5rem;
+  }
+  .fig-clear {
+    clear: both;
+  }
+  @media (max-width: 576px) {
+    .fig-left,
+    .fig-right {
+      float: none;
+      width: 100%;
+      margin: 1rem 0;
+    }
+  }
+</style>
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_cart.jpg" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>
 
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0;">
-  <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/eng_practice_wheel_rig.jpg" title="image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div style="flex: 1 1 260px;">
-    {% include figure.liquid loading="eager" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
-  </div>
+placeholder
+
+<div class="fig-clear"></div>
+
+## What I Did
+
+<div class="fig-right">
+  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_rig.jpg" title="image" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
 </div>
+
+placeholder
+
+<div class="fig-clear"></div>
+
+## Results
+
+<div class="fig-left">
+  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
+  <div class="caption">placeholder</div>
+</div>
+
+placeholder
+
+<div class="fig-clear"></div>
 
 ## Reflection
 
@@ -35,3 +82,5 @@ Skipping thorough documentation of my reasoning helped me get to an answer faste
 My engineering thesis brought these lessons together. Working in JSC's Propulsion Systems branch, I rebuilt a propellant gauging test stand for the Intuitive Machines IM-3 lunar lander, and this project led me to choose and independently design a warm-gas (electrothermal) thruster test stand for my thesis. The stand is designed to measure the specific impulse gain from heating the propellant before it reaches the nozzle. I sized the heater as a copper-block heat exchanger and chose a thrust of ~10 N, and my flow and heat-transfer model predicted an 8.6% gain in specific impulse. As the first project where I had to take requirements and make a quantitative prediction on my own, it taught me about both defending design decisions and thermal propulsion, specifically how much performance comes from adding energy to propellant.
 
 As a physicist, these courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
+
+<div class="fig-clear"></div>
