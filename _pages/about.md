@@ -4,14 +4,6 @@ title: Home
 permalink: /
 subtitle: B.S. Physics · B.A. Applied Engineering · Minor in Mathematics · Carthage College
 
-profile:
-  align: left
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Carthage College</p>
-    <p>Kenosha, WI</p>
-
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
@@ -40,36 +32,47 @@ latest_posts:
     margin-bottom: 2rem;
   }
   .post > .post-header .post-title,
+  .post > .post-header .post-title span,
   .post > .post-header .desc {
     color: #fff !important;
   }
 </style>
 
-<!-- About Me sits beside the portrait; the empty div below starts Skills under the photo. -->
-<div markdown="1" style="overflow: hidden;">
+<!-- Portrait + About Me row: the photo stays on the left with About Me beside it; on narrow screens About Me drops below the photo. -->
+<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.5rem;">
+  <div style="flex: 0 0 280px; max-width: 100%;">
+    {% include figure.liquid loading="eager" path="assets/img/prof_pic.jpg" title="Braedon Larsen" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">placeholder</div>
+  </div>
+  <div markdown="1" style="flex: 1 1 300px; min-width: 0;">
 
 ## About Me
 
 I am a graduating senior with the class of 2027 from Carthage College with a B.S in Physics and B.A in Applied Engineering with a minor in mathematics. I choose physics and engineering as I have always enjoyed large open ended problems and combining both of these fields provides me with many. After graduation, I plan to pursue a PhD researching advanced spacecraft propulsion methodologies focusing on experimental diagnostic systems. I have prepared myself for this next step by gaining research experience in microgravity fluids and spacecraft propulsion systems during my undergraduate.
 
+  </div>
 </div>
-<div style="clear: both;"></div>
 
 ## Skills Summary
 
-### Transferable Skills
+<!-- Skills dropdowns: click a category to open it. -->
+<style>
+  details.skills {
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  details.skills > summary {
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.25rem 0 0.5rem;
+  }
+  details.skills[open] > summary {
+    margin-bottom: 0.5rem;
+  }
+</style>
 
-- **Communication**
-  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Projects]({{ '/portfolio/extracurriculars/' | relative_url }}))
-- **Presentation Skills**
-  - Prepared and presented formal oral and poster presentations for academic conferences
-  - Prepared lectures to be given in class as part of both ([In-Class Work]({{ '/portfolio/in-class-work/' | relative_url }}))
-- **Teaching**
-  - Undertaken preceptor role for upper level physics courses teaching peers additional content and tutoring gaps in knowledge from lecture
-- **Independent Learning**
-  - Learned Finite Element and Monte Carlo simulation skills for creating acoustic fluid simulations ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
-
-### Technical Skills
+<details class="skills" markdown="1">
+<summary>Technical Skills</summary>
 
 - **Technical Writing**
   - Fluent in writing in Latex and Markdown for drafting and preparation of academic writing.
@@ -90,7 +93,25 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
   - Managed several repos for research projects using Git on Github
   - Monday.com, Agile Development, Git, LaTeX, Obsidian.md, Todoist
 
-### Research & Physics Skills
+</details>
+
+<details class="skills" markdown="1">
+<summary>Transferable Skills</summary>
+
+- **Communication**
+  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Projects]({{ '/portfolio/extracurriculars/' | relative_url }}))
+- **Presentation Skills**
+  - Prepared and presented formal oral and poster presentations for academic conferences
+  - Prepared lectures to be given in class as part of both ([In-Class Work]({{ '/portfolio/in-class-work/' | relative_url }}))
+- **Teaching**
+  - Undertaken preceptor role for upper level physics courses teaching peers additional content and tutoring gaps in knowledge from lecture
+- **Independent Learning**
+  - Learned Finite Element and Monte Carlo simulation skills for creating acoustic fluid simulations ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
+
+</details>
+
+<details class="skills" markdown="1">
+<summary>Research &amp; Physics Skills</summary>
 
 - **Data Analysis**
   - Researched, designed, and tested data analysis algorithms for detecting gas colloids in cylindrical tanks using optical cameras ([M.U.T.T.]({{ '/portfolio/mutt/' | relative_url }}))
@@ -102,13 +123,146 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Literature Research**
   - Developed research hypotheses and searched to find suitable pieces of literature and extract pertinent information from them on multiple occasions.
 
+</details>
+
 ## Contact Me
 
 | Email       | Phone       |
 | :---------- | :---------- |
 | placeholder | placeholder |
 
-<div style="max-width: 640px; margin: 2rem auto 0;">
-  {% include figure.liquid loading="lazy" path="assets/img/nasa_photo.jpg" title="Braedon Larsen" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
+<!--
+Photo reel: cycles every 5 seconds (pauses while the mouse is over it). To edit a slide, change its file name (src) or caption (data-caption).
+To add a slide, copy one <img ...> line. Images are shown whole, so portrait and landscape photos both fit.
+-->
+<div class="reel" id="photo-reel">
+  <div class="reel-frame">
+    <img class="reel-slide active" src="{{ '/assets/img/nasa_photo.jpg' | relative_url }}" alt="NASA headshot" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/nasa_shuttle_pose.jpg' | relative_url }}" alt="Space Shuttle trainer at Johnson Space Center" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/nasa_group.jpg' | relative_url }}" alt="OSTEM interns at Johnson Space Center" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/mutt_physcon_poster.jpg' | relative_url }}" alt="M.U.T.T. poster at PhysCon 2025" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/cover_extracurriculars.jpg' | relative_url }}" alt="Collegiate Rocket Launch" data-caption="placeholder">
+    <img class="reel-slide" src="{{ '/assets/img/sps_trebuchet.jpg' | relative_url }}" alt="SPS trebuchet" data-caption="placeholder">
+    <button class="reel-btn reel-prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <button class="reel-btn reel-next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+  <div class="caption reel-caption"></div>
+  <div class="reel-dots"></div>
 </div>
+
+<style>
+  .reel {
+    max-width: 720px;
+    margin: 2rem auto 0;
+  }
+  .reel-frame {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.06);
+  }
+  .reel-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+  }
+  .reel-slide.active {
+    opacity: 1;
+  }
+  .reel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 0;
+    border-radius: 50%;
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1.5rem;
+    line-height: 1;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+  }
+  .reel-prev {
+    left: 0.5rem;
+  }
+  .reel-next {
+    right: 0.5rem;
+  }
+  .reel-dots {
+    text-align: center;
+  }
+  .reel-dots button {
+    width: 0.6rem;
+    height: 0.6rem;
+    margin: 0 0.25rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--global-divider-color);
+    cursor: pointer;
+  }
+  .reel-dots button.active {
+    background: var(--global-theme-color);
+  }
+</style>
+
+<script>
+  (function () {
+    var reel = document.getElementById("photo-reel");
+    if (!reel) return;
+    var slides = reel.querySelectorAll(".reel-slide");
+    var caption = reel.querySelector(".reel-caption");
+    var dotsBox = reel.querySelector(".reel-dots");
+    var i = 0;
+    var timer = null;
+    var dots = [];
+    slides.forEach(function (_, k) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-label", "Show photo " + (k + 1));
+      b.addEventListener("click", function () {
+        show(k);
+        restart();
+      });
+      dotsBox.appendChild(b);
+      dots.push(b);
+    });
+    function show(k) {
+      i = (k + slides.length) % slides.length;
+      slides.forEach(function (s, n) {
+        s.classList.toggle("active", n === i);
+      });
+      dots.forEach(function (d, n) {
+        d.classList.toggle("active", n === i);
+      });
+      caption.textContent = slides[i].getAttribute("data-caption") || "";
+    }
+    function restart() {
+      clearInterval(timer);
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      timer = setInterval(function () {
+        show(i + 1);
+      }, 5000);
+    }
+    reel.querySelector(".reel-prev").addEventListener("click", function () {
+      show(i - 1);
+      restart();
+    });
+    reel.querySelector(".reel-next").addEventListener("click", function () {
+      show(i + 1);
+      restart();
+    });
+    reel.addEventListener("mouseenter", function () {
+      clearInterval(timer);
+    });
+    reel.addEventListener("mouseleave", restart);
+    show(0);
+    restart();
+  })();
+</script>

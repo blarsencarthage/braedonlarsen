@@ -102,7 +102,7 @@ posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: calc((100vw + 930px) / 2) # page width: half the side margins of the original 930px layout. Set back to 930px to undo.
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
