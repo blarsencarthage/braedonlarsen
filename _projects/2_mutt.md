@@ -5,7 +5,7 @@ role: "2025 NASA OSTEM MOSAICS Intern · Johnson Space Center, Houston, TX · Ju
 description: "placeholder"
 img: assets/img/microgravity_payload_bench.jpg
 permalink: /portfolio/mutt/
-importance: 1
+importance: 2
 ---
 
 <!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
@@ -36,6 +36,8 @@ importance: 1
   }
 </style>
 
+## Overview
+
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
@@ -44,6 +46,8 @@ importance: 1
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## What I Did
 
@@ -61,6 +65,8 @@ NASA Techleap Prize Project (Project ongoing at Carthage)
 
 <div class="fig-clear"></div>
 
+<hr>
+
 ## Results
 
 <div class="fig-left">
@@ -71,6 +77,8 @@ NASA Techleap Prize Project (Project ongoing at Carthage)
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## Reflection
 

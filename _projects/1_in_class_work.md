@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "In-Class Lectures"
+title: "In-Class Work"
 role: "PHY2300 Modern Physics"
 description: "placeholder"
 img: assets/img/lecture_solar_fusion.png
-permalink: /portfolio/in-class-lectures/
-importance: 2
+permalink: /portfolio/in-class-work/
+importance: 1
 ---
 
 <!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
@@ -36,6 +36,8 @@ importance: 2
   }
 </style>
 
+## Overview
+
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/placeholder.png" title="image" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
@@ -44,6 +46,8 @@ importance: 2
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## What I Did
 
@@ -56,6 +60,8 @@ placeholder
 
 <div class="fig-clear"></div>
 
+<hr>
+
 ## Results
 
 <div class="fig-left">
@@ -66,6 +72,8 @@ placeholder
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## Reflection
 

@@ -1,10 +1,10 @@
 ---
 layout: page
-title: "Engineering Practice I & II"
+title: "Applied Engineering"
 role: "Experimentation Lead · EGR 2700 & EGR 2710 Cumulative Project"
 description: "placeholder"
 img: assets/img/eng_practice_cart.jpg
-permalink: /portfolio/engineering-practice/
+permalink: /portfolio/applied-engineering/
 importance: 3
 ---
 
@@ -36,6 +36,8 @@ importance: 3
   }
 </style>
 
+## Overview
+
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/eng_practice_cart.jpg" title="image" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
@@ -44,6 +46,8 @@ importance: 3
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## What I Did
 
@@ -56,6 +60,8 @@ placeholder
 
 <div class="fig-clear"></div>
 
+<hr>
+
 ## Results
 
 <div class="fig-left">
@@ -66,6 +72,8 @@ placeholder
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## Reflection
 

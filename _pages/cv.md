@@ -92,7 +92,7 @@ nav_order: 2
 - Constrained the system to produce ~10 N of thrust using a mass flow rate of 14 g/s at 250 psig input pressure
 - Predicted an 8.6% improvement in exhaust specific impulse after engaging the heat exchanger, based on flow and heat-transfer calculations
 
-**WSGC Collegiate Rocket Launch — Team Lead** · Nov 2025 – Apr 2026 ([more]({{ '/portfolio/extracurricular-leadership/' | relative_url }}))
+**WSGC Collegiate Rocket Launch — Team Lead** · Nov 2025 – Apr 2026 ([more]({{ '/portfolio/extracurriculars/' | relative_url }}))
 
 - Managed a six-person team, covering scheduling, deliverables, and timelines, and taught new members rocketry practices and how to work on an engineering team
 - Wrote design documentation justifying design decisions for both a critical design review and a flight readiness review
@@ -106,7 +106,7 @@ nav_order: 2
 - Tested the fabricated model with a 1 meter tether length spinning at 3 RPM, using a variable center-of-mass ring adjusted for modular weight placement
 - Wrote the operating manual and documentation for the demo model for presentation at a Yuri's Night gala in Los Angeles, CA
 
-**Engineering Practice I and II Cumulative Project — Experimentation Lead** · Aug 2024 – May 2025 ([more]({{ '/portfolio/engineering-practice/' | relative_url }}))
+**Engineering Practice I and II Cumulative Project — Experimentation Lead** · Aug 2024 – May 2025 ([more]({{ '/portfolio/applied-engineering/' | relative_url }}))
 
 - Designed and built a custom test rig to measure decay in caster wheel diameter using a 20 lb static load with a fixed time interval for each wheel
 - Measured decay rates across 4 wheel types and identified the wheel with the slowest decay, which lost 7.8 mm of diameter over 40 minutes of experimental runtime on a belt-fed abrasive surface

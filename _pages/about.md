@@ -60,10 +60,10 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 ### Transferable Skills
 
 - **Communication**
-  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurricular Leadership]({{ '/portfolio/extracurricular-leadership/' | relative_url }}))
+  - Coordinated CRL team and managed project deliverables and deadlines ([Extracurriculars]({{ '/portfolio/extracurriculars/' | relative_url }}))
 - **Presentation Skills**
   - Prepared and presented formal oral and poster presentations for academic conferences
-  - Prepared lectures to be given in class as part of both ([In-Class Lectures]({{ '/portfolio/in-class-lectures/' | relative_url }}))
+  - Prepared lectures to be given in class as part of both ([In-Class Work]({{ '/portfolio/in-class-work/' | relative_url }}))
 - **Teaching**
   - Undertaken preceptor role for upper level physics courses teaching peers additional content and tutoring gaps in knowledge from lecture
 - **Independent Learning**
@@ -76,7 +76,7 @@ I am a graduating senior with the class of 2027 from Carthage College with a B.S
 - **Engineering Design**
   - Familiar with multiple different CAD software for drafting and design of parts
   - CAD: SOLIDWORKS, Autodesk Fusion and Inventor, Onshape, KiCad
-  - Knowledge of engineering documentation and report writing ([Engineering Practice I & II]({{ '/portfolio/engineering-practice/' | relative_url }}))
+  - Knowledge of engineering documentation and report writing ([Applied Engineering]({{ '/portfolio/applied-engineering/' | relative_url }}))
 - **Computer Programming**
   - Formal coursework lead to projects developing in: Java, C, C#, Swift, Python, and MATLAB
   - Programming and Analysis: Python (NumPy, Pandas, TrackPy, OpenCV, Matplotlib), C, C#, MATLAB (Phased Array Toolbox, Data Plotting), Java, JavaScript (WebUI Design), LabVIEW (LXI Interfacing), Mathematica

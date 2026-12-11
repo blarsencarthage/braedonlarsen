@@ -11,14 +11,14 @@ children:
   - title: overview
     permalink: /portfolio/
   - title: divider
+  - title: In-Class Work
+    permalink: /portfolio/in-class-work/
   - title: M.U.T.T.
     permalink: /portfolio/mutt/
-  - title: In-Class Lectures
-    permalink: /portfolio/in-class-lectures/
-  - title: Engineering Practice
-    permalink: /portfolio/engineering-practice/
-  - title: Extracurricular Leadership
-    permalink: /portfolio/extracurricular-leadership/
+  - title: Applied Engineering
+    permalink: /portfolio/applied-engineering/
+  - title: Extracurriculars
+    permalink: /portfolio/extracurriculars/
 ---
 
 <!-- Each entry is generated from a file in _projects/ (ordered by "importance"): title, role, description and img come from that file's front matter. -->

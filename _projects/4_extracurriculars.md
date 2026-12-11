@@ -1,10 +1,10 @@
 ---
 layout: page
-title: "Extracurricular Leadership"
+title: "Extracurriculars"
 role: "WSGC Collegiate Rocket Launch Team Lead · Society of Physics Students President · Rocketry Club President"
 description: "placeholder"
 img: assets/img/rocket_launch.jpg
-permalink: /portfolio/extracurricular-leadership/
+permalink: /portfolio/extracurriculars/
 importance: 4
 ---
 
@@ -36,6 +36,8 @@ importance: 4
   }
 </style>
 
+## Overview
+
 <div class="fig-left">
   {% include figure.liquid loading="lazy" path="assets/img/rocket_launch.jpg" title="image" class="img-fluid rounded z-depth-1" %}
   <div class="caption">placeholder</div>
@@ -44,6 +46,8 @@ importance: 4
 placeholder
 
 <div class="fig-clear"></div>
+
+<hr>
 
 ## Reflection
 
