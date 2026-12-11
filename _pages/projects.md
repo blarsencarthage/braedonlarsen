@@ -13,7 +13,7 @@ children:
   - title: divider
   - title: Academic Work and Teaching
     permalink: /portfolio/in-class-work/
-  - title: "2025 & 2026 NASA OSTEM Internships – Microgravity Ullage Trapping Technology"
+  - title: "2025 & 2026 NASA OSTEM Internships"
     permalink: /portfolio/mutt/
   - title: Applied Engineering Degree
     permalink: /portfolio/applied-engineering/
