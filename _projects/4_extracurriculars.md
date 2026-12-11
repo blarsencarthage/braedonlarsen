@@ -8,30 +8,47 @@ permalink: /portfolio/extracurriculars/
 importance: 4
 ---
 
-<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<!-- Layout: each section is two columns, images on one side and text on the other (sides alternate by section).
+     The text column is always the same width and never wraps under an image. On phones the columns stack. -->
 <style>
-  .fig-left,
-  .fig-right {
-    width: 45%;
-    margin-bottom: 1rem;
+  .sec-row {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin: 0.5rem 0 1rem;
   }
-  .fig-left {
-    float: left;
-    margin-right: 1.5rem;
+  .sec-row.media-right {
+    flex-direction: row-reverse;
   }
-  .fig-right {
-    float: right;
-    margin-left: 1.5rem;
+  .sec-media {
+    flex: 0 0 38%;
+    max-width: 38%;
   }
-  .fig-clear {
-    clear: both;
+  .sec-media figure {
+    margin-bottom: 0.25rem;
+    text-align: center;
   }
-  @media (max-width: 576px) {
-    .fig-left,
-    .fig-right {
-      float: none;
+  .sec-media img {
+    max-height: 440px;
+    width: auto !important;
+    max-width: 100%;
+  }
+  .sec-media .caption {
+    margin-bottom: 1.25rem;
+  }
+  .sec-text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  @media (max-width: 768px) {
+    .sec-row,
+    .sec-row.media-right {
+      flex-direction: column;
+    }
+    .sec-media {
+      flex-basis: auto;
+      max-width: 100%;
       width: 100%;
-      margin: 1rem 0;
     }
   }
 </style>
@@ -54,10 +71,12 @@ importance: 4
 
 ## Overview
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/rocket_launch.jpg" title="Collegiate Rocket Launch rocket on the pad" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Carthage's CRL teams finished competition rocket on the pad ready for launch</div>
-</div>
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/rocket_launch.jpg" title="Collegiate Rocket Launch rocket on the pad" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">Carthage's CRL teams finished competition rocket on the pad ready for launch</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (UCB Smead Scholars, GT Short Answers). Mostly your sentences; connecting lines are new. -->
 
@@ -67,18 +86,21 @@ These roles also taught me my limits. In Spring 2026 I was leading the Collegiat
 
 My goal after a PhD is to lead research in propulsion, and I want to run a research group the way I ran these teams, making sure new engineers understand the whys and hows of both the design and the project. I believe academia has a duty to the people within it, to help our fields grow and to make sure everyone who can be a researcher has the chance to be one.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## WSGC Collegiate Rocket Launch
 
-Team Lead · Nov 2025 – Apr 2026
+<div class="sec-row media-right">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/rocket_onboard_camera.jpg" title="View from the rocket onboard camera" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">View from the CRL rocket on ascent</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/rocket_onboard_camera.jpg" title="View from the rocket onboard camera" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">View from the CRL rocket on ascent</div>
-</div>
+Team Lead · Nov 2025 – Apr 2026
 
 - Managed a six-person team, covering scheduling, deliverables, and timelines, and taught new members rocketry practices and how to work on an engineering team
 - Wrote design documentation justifying design decisions for both a critical design review and a flight readiness review
@@ -88,33 +110,39 @@ Team Lead · Nov 2025 – Apr 2026
 
 As team lead for Carthage's Wisconsin Space Grant Consortium Collegiate Rocket Launch team, I led members with no experience in rocketry or, for many, in any engineering project. Through group discussions and feedback on new members' work, I made the team a place where people learned the whys of engineering design and not just the hows. The team built and launched a rocket that met the project's active control criteria.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## Society of Physics Students
 
-Secretary · 2024–25 · President · 2025–26 · Treasurer · 2026–27
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/sps_trebuchet.jpg" title="SPS trebuchet" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">SPS's in-house built trebuchet for launching pumpkins 150 ft for our annual harvest hurl event</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/sps_trebuchet.jpg" title="SPS trebuchet" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">SPS's in-house built trebuchet for launching pumpkins 150 ft for our annual harvest hurl event</div>
-</div>
+Secretary · 2024–25 · President · 2025–26 · Treasurer · 2026–27
 
 As President of Carthage's Society of Physics Students chapter, I set its policy and chose events to build a physics and engineering community. At meetings, I made a point to help new members with homework and course advising. The chapter also funded and sent seven members to the 2025 Physics and Astronomy Congress, connecting them with the physics community and graduate schools. I have also served SPS as Secretary and now Treasurer, and served as President of the Carthage Rocketry Club.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## Space for Teachers: Project Hail Mary
 
-Demo Model Designer · Oct 2025 – Apr 2026
+<div class="sec-row media-right">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/hail_mary_models.jpg" title="Project Hail Mary demo model" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">The finished Project Hail Mary demo model packaged to be shipped for presentation at a Yuri's Night Gala</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/hail_mary_models.jpg" title="Project Hail Mary demo model" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">The finished Project Hail Mary demo model packaged to be shipped for presentation at a Yuri's Night Gala</div>
-</div>
+Demo Model Designer · Oct 2025 – Apr 2026
 
 - Designed and fabricated a 1:72-scale model of the Hail Mary as described in _Project Hail Mary_ by Andy Weir
 - Tested the fabricated model with a 1 meter tether length spinning at 3 RPM, using a variable center-of-mass ring adjusted for modular weight placement
@@ -122,4 +150,5 @@ Demo Model Designer · Oct 2025 – Apr 2026
 
 placeholder
 
-<div class="fig-clear"></div>
+  </div>
+</div>

@@ -8,30 +8,47 @@ permalink: /portfolio/mutt/
 importance: 2
 ---
 
-<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<!-- Layout: each section is two columns, images on one side and text on the other (sides alternate by section).
+     The text column is always the same width and never wraps under an image. On phones the columns stack. -->
 <style>
-  .fig-left,
-  .fig-right {
-    width: 45%;
-    margin-bottom: 1rem;
+  .sec-row {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin: 0.5rem 0 1rem;
   }
-  .fig-left {
-    float: left;
-    margin-right: 1.5rem;
+  .sec-row.media-right {
+    flex-direction: row-reverse;
   }
-  .fig-right {
-    float: right;
-    margin-left: 1.5rem;
+  .sec-media {
+    flex: 0 0 38%;
+    max-width: 38%;
   }
-  .fig-clear {
-    clear: both;
+  .sec-media figure {
+    margin-bottom: 0.25rem;
+    text-align: center;
   }
-  @media (max-width: 576px) {
-    .fig-left,
-    .fig-right {
-      float: none;
+  .sec-media img {
+    max-height: 440px;
+    width: auto !important;
+    max-width: 100%;
+  }
+  .sec-media .caption {
+    margin-bottom: 1.25rem;
+  }
+  .sec-text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  @media (max-width: 768px) {
+    .sec-row,
+    .sec-row.media-right {
+      flex-direction: column;
+    }
+    .sec-media {
+      flex-basis: auto;
+      max-width: 100%;
       width: 100%;
-      margin: 1rem 0;
     }
   }
 </style>
@@ -54,56 +71,69 @@ importance: 2
 
 ## Project Overview
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">MUTT suborbital payload on workbench at JSC undergoing waveform generator testing</div>
-</div>
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/microgravity_payload_bench.jpg" title="M.U.T.T. payload on the bench" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">MUTT suborbital payload on workbench at JSC undergoing waveform generator testing</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Carthage's Microgravity Lab
 
 **Project goal:** Use a phased array of ultrasonic transducers to generate a pressure null that traps gas nucleated from liquid propellant, creating phase separation of liquid and gas in microgravity for refueling operations.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## 2025: Modeling and 2D Analysis
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/mutt_bubble_tracking.png" title="Bubble tracking with TrackPy" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
-</div>
+<div class="sec-row media-right">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/mutt_bubble_tracking.png" title="Bubble tracking with TrackPy" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">placeholder</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 - Developed theoretical models of single-bubble behavior of nucleated gas volume within a tank of FC-72 with ultrasonic acoustic fields propagating through it
 - Determined early sizing constraints for the upper experimental compartment and data collection systems, based on predicted bubble size, dissolved gas volume, and payload size limits
 - Developed 2D bubble position and size analysis in Python using TrackPy and OpenCV to feed design decisions
 
-<div class="fig-clear"></div>
+  </div>
+
+</div>
 
 <hr>
 
 ## 2026: Flight Software and 3D Analysis
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/mutt_phase_waves.jpg" title="Acoustic drive signals on the oscilloscope" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Oscilloscope screen of waveform generator channels from the MUTT suborbital payload</div>
-</div>
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/mutt_phase_waves.jpg" title="Acoustic drive signals on the oscilloscope" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">Oscilloscope screen of waveform generator channels from the MUTT suborbital payload</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 - Wrote Python flight software for the experiment flight computer, taking spacecraft inputs over RS-422
 - Commanded the relay power distribution board and arbitrary waveform generators, sequencing subsystem power-up and experiment start from the flight timeline
 - Extended data analysis to determine 3D bubble size and position in the cylindrical tank from optical cameras using multiple camera perspectives
 - Developed a resonant-radiation-force model of a 100 kHz phased-array acoustic trap to predict pressure-null generation locations inside a bounded model of the tank
 
-<div class="fig-clear"></div>
+  </div>
+
+</div>
 
 <hr>
 
 ## Presentations & Publications
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/mutt_physcon_poster.jpg" title="M.U.T.T. poster at PhysCon 2025" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Me next to my poster on computer vision algorithms for MUTT at the 2025 Physics and Astronomy Congress</div>
-</div>
+<div class="sec-row media-right">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/mutt_physcon_poster.jpg" title="M.U.T.T. poster at PhysCon 2025" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">Me next to my poster on computer vision algorithms for MUTT at the 2025 Physics and Astronomy Congress</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 **Publications**
 
@@ -121,27 +151,28 @@ NASA TechLeap Prize project · PI: Dr. Kevin Crosby · Project ongoing at Cartha
 - OSTEM Intern Exit Presentation, Microgravity Ullage Trapping Technology EP4 Progress Update — Houston, TX · Aug 2025
 - Alvarez, J., Bonnett, O., Farmer, S., Farr, S., and **Larsen, B.**, "Acoustic Phase Separation for In-Space Refueling" — MOSAICS Student Symposium, Houston, TX · Jul 2025
 
-<div class="fig-clear"></div>
+  </div>
+
+</div>
 
 <hr>
 
 ## Reflection
 
-<!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (OSU SoP, GT Short Answers, OSU Writing Sample). Mostly your sentences; connecting lines are new. -->
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/nasa_group.jpg" title="OSTEM interns at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">placeholder</div>
+    {% include figure.liquid loading="lazy" path="assets/img/nasa_shuttle_pose.jpg" title="Space Shuttle trainer at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">Me next to a space shuttle simulator at JSC's Mission Control Center</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/nasa_group.jpg" title="OSTEM interns at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">placeholder</div>
-</div>
+<!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (OSU SoP, GT Short Answers, OSU Writing Sample). Mostly your sentences; connecting lines are new. -->
 
 My most formative research experience has been Microgravity Ullage Trapping Technology (MUTT), a suborbital payload scheduled to fly with Virgin Galactic. MUTT occupied most of both NASA OSTEM internships at Johnson Space Center and the academic year in between, and it continues in-house at Carthage's Microgravity Lab under Dr. Crosby.
 
 Without gravity, gas and liquid in a tank do not separate on their own, so a spacecraft cannot vent gas without also losing propellant. MUTT investigates the viability of using an ultrasonic phased array to produce a pressure trap within the fluid of a propellant tank long enough to hold nucleated gas, inducing phase separation in microgravity so that gas can be vented during refueling. My PI, Dr. Crosby, had me develop the diagnostics that would verify trapping in microgravity, program the Python flight software for the payload, and help develop simulations of the acoustic field.
-
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/nasa_shuttle_pose.jpg" title="Space Shuttle trainer at Johnson Space Center" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Me next to a space shuttle simulator at JSC's Mission Control Center</div>
-</div>
 
 The payload's mass, volume, and power limitations ruled out laser-based methods such as holography, leaving optical cameras as the only diagnostic. My first benchtop design used a 20,000 fps high-speed camera to image the wave of nucleation as the acoustic wave traveled through a cuvette of fluid. My measurements disagreed with my predictions. Refraction through the fluid and the cuvette, combined with the unknown depth of each bubble, distorted apparent diameters by over 21%, depending on each bubble's position in the cuvette and the frequency of the acoustic field used to nucleate it. A single camera couldn't separate a bubble's size from its depth, so the planned method for flight would not work.
 
@@ -151,4 +182,5 @@ The simulations taught me a second lesson. Using COMSOL Multiphysics to model ac
 
 This work built what I consider my strongest skills, developing diagnostic tools for environments where observation is difficult and combining those observations with predictions based on simulations and models. I have met disagreement between measurement and prediction many times since, and when measurements fall outside a prediction's expected bounds, I use the disagreement to find what the prediction missed. MUTT also left me with questions, such as whether a hydrophone could measure the acoustic field directly rather than reconstructing it from bubble behavior, without perturbing the field it measures. These questions were outside the scope of the project, and they are a large part of why I want to pursue a PhD, where I can own the full scope of a project, learn to ask and answer my own questions and judge which ones matter, and have the time to fully study them.
 
-<div class="fig-clear"></div>
+  </div>
+</div>

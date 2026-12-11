@@ -8,30 +8,47 @@ permalink: /portfolio/applied-engineering/
 importance: 3
 ---
 
-<!-- Image layout: each image floats beside the text that follows it, alternating sides (fig-left / fig-right). On phones they stack full width. -->
+<!-- Layout: each section is two columns, images on one side and text on the other (sides alternate by section).
+     The text column is always the same width and never wraps under an image. On phones the columns stack. -->
 <style>
-  .fig-left,
-  .fig-right {
-    width: 45%;
-    margin-bottom: 1rem;
+  .sec-row {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin: 0.5rem 0 1rem;
   }
-  .fig-left {
-    float: left;
-    margin-right: 1.5rem;
+  .sec-row.media-right {
+    flex-direction: row-reverse;
   }
-  .fig-right {
-    float: right;
-    margin-left: 1.5rem;
+  .sec-media {
+    flex: 0 0 38%;
+    max-width: 38%;
   }
-  .fig-clear {
-    clear: both;
+  .sec-media figure {
+    margin-bottom: 0.25rem;
+    text-align: center;
   }
-  @media (max-width: 576px) {
-    .fig-left,
-    .fig-right {
-      float: none;
+  .sec-media img {
+    max-height: 440px;
+    width: auto !important;
+    max-width: 100%;
+  }
+  .sec-media .caption {
+    margin-bottom: 1.25rem;
+  }
+  .sec-text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  @media (max-width: 768px) {
+    .sec-row,
+    .sec-row.media-right {
+      flex-direction: column;
+    }
+    .sec-media {
+      flex-basis: auto;
+      max-width: 100%;
       width: 100%;
-      margin: 1rem 0;
     }
   }
 </style>
@@ -54,27 +71,34 @@ importance: 3
 
 ## Overview
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_cart.jpg" title="Prototype warehouse cart" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">The finished prototype from Engineering Practice's warehouse cart project</div>
-</div>
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/eng_practice_cart.jpg" title="Prototype warehouse cart" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">The finished prototype from Engineering Practice's warehouse cart project</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
 <!-- DRAFT (presentation, Dec 3): assembled from your grad school essays (your Reflection No. 3, OSU Writing Sample, OSU SoP). Mostly your sentences; connecting lines are new. -->
 
 Throughout my time at Carthage I have stood out as a double major in physics and applied engineering. This portfolio discusses how working within a physics degree has shaped me, but equally as important to the person I am nearing the end of college is my work in engineering. There have been several impactful experiences in engineering that have taught me lessons I would have never learned in physics. The first major experience that comes to my mind is the Engineering Practice courses taught by Dr. Lavorata.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## Engineering Practice
 
-Experimentation Lead · EGR 2700 & EGR 2710 · Aug 2024 – May 2025
+<div class="sec-row media-right">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_rig.jpg" title="Wheel wear test rig" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">Experimental test aperatus developed for Engineering Practice dubbed "The Wheel Destroyer", to test the rate at which material was lost on the wheels over the same amount of time in testing</div>
+    {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">The graphed data from testing cart wheels, data shows the log of the diameter of the wheel over the amount of time it was tested on the wheel destroyer</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_rig.jpg" title="Wheel wear test rig" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">Experimental test aperatus developed for Engineering Practice dubbed "The Wheel Destroyer", to test the rate at which material was lost on the wheels over the same amount of time in testing</div>
-</div>
+Experimentation Lead · EGR 2700 & EGR 2710 · Aug 2024 – May 2025
 
 - Designed and built a custom test rig to measure decay in caster wheel diameter using a 20 lb static load with a fixed time interval for each wheel
 - Measured decay rates across 4 wheel types and identified the wheel with the slowest decay, which lost 7.8 mm of diameter over 40 minutes of experimental runtime on a belt-fed abrasive surface
@@ -82,27 +106,25 @@ Experimentation Lead · EGR 2700 & EGR 2710 · Aug 2024 – May 2025
 
 This series of two classes was designed to be a comprehensive engineering project experience from project proposal to a final prototype design. While there were many lessons I learned in project planning and management, the biggest lesson I learned was documentation. In engineering, there are commonly several large reports and presentations given to stakeholders throughout the project development cycle to ensure that you are keeping to some standard of what they envision for the project. The ease in preparing these reports is directly correlated to how well your group has maintained strict and large quantities of notes regarding design decisions, calculations, and general thought processes.
 
-<div class="fig-left">
-  {% include figure.liquid loading="lazy" path="assets/img/eng_practice_wheel_wear_plot.png" title="EES 6in - Log of Diameter vs Time" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">The graphed data from testing cart wheels, data shows the log of the diameter of the wheel over the amount of time it was tested on the wheel destroyer</div>
-</div>
-
 I did not fully take this lesson into my research at first. Early on in my research on MUTT, my PI, Dr. Crosby, asked me to research the concept of bubble nucleation and determine how it affected the design decisions for the project's tank dimensions. I had not yet taken the upper-level courses much of the work required, but I did the research over the course of a week and came up with my own conclusion about what tank diameters would produce the best reflections for our purposes. Afterwards, I asked him what he thought of my process. He told me that my content was okay, but he needed documentation showing how my understanding progressed, because I had made mistakes in my assumptions of how material coefficients modify reflection for acoustic waves and he couldn't see where they entered. I did have some documentation, but it didn't build a clear picture of the evolution of my thinking over that week.
 
 Skipping thorough documentation of my reasoning helped me get to an answer faster, which works in courses where the ideas are presented in approachable chunks. For research, however, I needed that documentation to go back and understand how I arrived at my conclusions. After this, I began organizing my knowledge by writing down or dictating my thoughts as I have them, and then revising my notes to build my knowledge on the subject. I have found that in research, depending on the environment, projects can get less structured and more chaotic, and there is less motivation to keep up with documentation practices. Because of this, I make it my effort to document thoroughly and effectively, so that beyond my own time on a particular project, my work is remembered and accessible to others. Having to write out processes or ideas also gives a different perspective for sanity-checking than when the idea is only in your head. Engineering documentation can slow you down in some ways, but it helps ensure you never have to backtrack over yourself.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
 
 <hr>
 
 ## Engineering Thesis
 
-EGR 4900 · Aug – Dec 2026 · Advisor: Dr. R. Crowley
+<div class="sec-row media-left">
+  <div class="sec-media">
+    {% include figure.liquid loading="lazy" path="assets/img/thesis_cad.png" title="Warm gas thruster test stand CAD" class="img-fluid rounded z-depth-1" %}
+    <div class="caption">CAD Model of my engineering thesis experiment of a Warm Gas Thruster experimental test stand</div>
+  </div>
+  <div class="sec-text" markdown="1">
 
-<div class="fig-right">
-  {% include figure.liquid loading="lazy" path="assets/img/thesis_cad.png" title="Warm gas thruster test stand CAD" class="img-fluid rounded z-depth-1" %}
-  <div class="caption">CAD Model of my engineering thesis experiment of a Warm Gas Thruster experimental test stand</div>
-</div>
+EGR 4900 · Aug – Dec 2026 · Advisor: Dr. R. Crowley
 
 - Designed a benchtop resistojet test stand to measure specific impulse gains in small-scale thrusters under added heat from a gas heat exchanger, and developed a CAD model in Onshape
 - Designed a custom copper-block heat exchanger to improve the specific impulse of the exhaust gas
@@ -115,4 +137,5 @@ My engineering thesis brought these lessons together. Working in JSC's Propulsio
 
 As a physicist, these courses gave me something my physics coursework did not. They taught me to treat a project as something other people need to follow, review, and build on, which is exactly what research requires.
 
-<div class="fig-clear"></div>
+  </div>
+</div>
